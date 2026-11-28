@@ -33,17 +33,19 @@ Use the default delivery agents within the authorized scope and wait for each pr
 Use separate top-level tasks only where explicitly requested and supported.
 Keep shared state in <existing convention or minimal chosen file>.
 Assign clear edit ownership or isolated worktrees for concurrent editors.
-For software delivery, finish planning before starting production coding or test writing.
+For software delivery, finish planning before coding or test writing when planning applies.
 Run code and test work in parallel only when their contract is stable and edit ownership is separate. Sequence dependent work.
 Require applicable verification to pass on the combined candidate before code review. Start security review after code review passes or is explicitly omitted where policy permits. Apply any exclusion or restriction on security review.
 Diagnose verification failures before routing fixes. Reverify changes and follow up with the original reviewer for re-review. Report a blocker when the evidence no longer supports a new action.
 Do not infer approval for deployment, merging, publication, or other excluded actions.
-Finish with the outcome, exact candidate, verification, unresolved findings, and acceptance status.
+Use the bundled worker handoff and run the final report step.
 ```
 
 This template does not itself authorize every action in its placeholders. Ground the final prompt in what the human requested.
 
 ## Worker assignment
+
+Use the [worker handoff](reporting.md#worker-handoff) for the completion reply. Include the format and the role-specific evidence in the assignment so the worker can reply without reopening this guide.
 
 ```text
 Outcome:
@@ -53,7 +55,7 @@ Allowed actions and test-execution limits:
 Editing ownership / worktree:
 Dependencies:
 Required evidence and acceptance:
-Return: findings, source locations, changed artifacts, exact candidate, checks actually run, blockers.
+Return: role, candidate, one result and evidence reference per assigned criterion touched, and open actions with owners.
 Stop when: outcome complete or a concrete dependency/permission/decision blocks it.
 ```
 

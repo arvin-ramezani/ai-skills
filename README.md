@@ -62,7 +62,7 @@ Location: [`skills/test-engineering`](skills/test-engineering)
 
 ### Codex Orchestration
 
-Acts as the orchestration engineer for explicitly invoked software implementation tasks, coordinating planning, code, tests, verification, code review, and security review through subagents by default, with opt-outs for excluded roles.
+Acts as the orchestration engineer for explicitly invoked software implementation tasks, coordinating eligible delivery roles through subagents, collecting evidence with simple worker handoffs, and producing a short visual task report by default, with plain-English role exclusions.
 
 Location: [`skills/codex-orchestration`](skills/codex-orchestration)
 
