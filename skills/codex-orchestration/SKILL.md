@@ -1,6 +1,6 @@
 ---
 name: codex-orchestration
-description: Act as the orchestration engineer for software implementation. On explicit invocation, coordinate planning, code, tests, verification, code review, and security review with native subagents by default. Also supports orchestration design, manual handoffs, and skill updates.
+description: Act as the orchestration engineer for software implementation. On explicit invocation, coordinate delivery with native subagents by default, collect evidence, and finish with a short visual task report. Also supports orchestration design, manual handoffs, and skill updates.
 ---
 
 # Codex orchestration
@@ -20,6 +20,7 @@ Honor design-only, plan-only, review-only, read-only, audit, and skill-edit requ
 Use simple English. Prefer a coherent end-to-end outcome over splitting by file, layer, size, or time. Preserve the user's testing, review, production, and approval constraints.
 
 Read [conventions.md](references/conventions.md) for role ownership, opt-outs, and correction loops.
+Read [reporting.md](references/reporting.md) before dispatching workers and when finishing the task.
 Read [capabilities.md](references/capabilities.md) before making capability claims.
 Read [session-lifecycle.md](references/session-lifecycle.md) when starting, messaging, waiting, or resuming sessions.
 Read [shared-state.md](references/shared-state.md) when sharing context or recovering work.
@@ -28,12 +29,15 @@ Use [sources.md](references/sources.md) for dated official evidence and refresh 
 
 ## Default software delivery
 
-1. Spawn a planning agent and accept its plan and criteria before implementation starts.
+Before assigning any role, apply plain English exclusions and [repository delivery rules](references/conventions.md#software-delivery). Run only the stages that apply and whose prerequisites are met. Mark an unmet mandatory gate Pending and keep its dependent stages blocked.
+
+1. If planning applies, spawn a planning agent and accept its plan and criteria before implementation starts.
 2. Spawn separate production code and test writing agents. Work in parallel when the contract is stable and edit ownership is separate.
 3. Spawn a verification agent to run authorized checks on the combined candidate. Diagnose failures before edits, route confirmed defects to the responsible writer, and have the verifier rerun affected checks after each fix.
 4. After required verification passes, spawn a read-only code reviewer, then a separate read-only security reviewer. Run both by default where allowed. Advance once an earlier gate passes or is explicitly omitted and policy allows proceeding. After a fix, reverify and send the updated candidate back to the original reviewer for that stage.
+5. Once delivery finishes or reaches a blocker, collect the final evidence and run the reporting step below.
 
-Apply exclusions such as `defer security review` or `do not use a test-writing agent` before spawning. Report any mandatory gate that remains pending. Schedule agents within the available concurrency and retain their IDs for follow-ups. The main session owns coordination and integration. Workers report back to it without delegating further. See [delivery conventions](references/conventions.md#software-delivery).
+Schedule agents within the available concurrency and retain their IDs for follow-ups. The main session owns coordination and integration. Workers report back to it without delegating further.
 
 ## Select an execution route
 
@@ -58,6 +62,8 @@ Use separate file ownership or verified worktree isolation for concurrent edits.
 
 Give each worker a bounded outcome, precise scope, inputs, tool/action permissions, editing ownership, baseline/version, acceptance criteria, reporting format, and stopping conditions.
 
+Give native subagents and explicitly requested separate chats the same [worker handoff](references/reporting.md#worker-handoff). Collect their final replies and check their references before passing evidence on.
+
 For independent review, provide requirements and raw candidate artifacts rather than a desired verdict or the implementor's conclusions. Reviewers do not implement their own corrections.
 
 Register real worker/session IDs and locations. Wait through native wait tools when available. Inspect completed output and required artifacts. A timeout, queued message, idle session, progress update, or lack of errors is not proof of success.
@@ -68,12 +74,9 @@ Route concrete feedback to the responsible worker and verify the updated candida
 
 Keep one coordinator responsible for integration and authoritative status. Treat memory as recall, not a transaction log or permissions source. Use explicit versioned handoffs for coordination.
 
-Report:
-- Outcome and material limitations.
-- Exact candidate/version and changed artifacts.
-- Checks actually run, by whom, against which version.
-- Independent findings and whether they are resolved.
-- Remaining blockers or acceptance actions.
+For an implementation task, produce one short visual report by default. The Command Center checks and assembles the evidence, assigns an authorized and available report agent using [the report instructions](references/reporting.md#report-instructions), and inspects the resulting artifact before returning its link. Assign only the report artifact to that agent. If the report agent is excluded or unavailable, or its output cannot be recovered, the Command Center writes the report. If file output is unavailable, include the same essentials and a compact text diagram in chat.
+
+Honor an explicit request to omit the report itself. For scoped non-implementation work, follow the requested deliverable and use the report format when requested.
 
 Do not convert implementation completion into review approval, local checks into production success, or a review into permission to deploy/merge.
 
