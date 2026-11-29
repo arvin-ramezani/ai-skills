@@ -56,3 +56,4 @@ Start with one sentence on the outcome and count each criterion once. Add a smal
 Identify how a later Cezar step can retrieve these records after a worker exits or resumes. Use the simplest mechanism the experiments confirm. Then give me a short, ready-to-paste completion instruction for each role in my actual workflow, plus one example of how the lead passes collected evidence to the Reporter.
 
 [Reporting approach shown by Maximilian at 17:27](https://www.youtube.com/watch?v=Jesl78tutnY&t=1047s)
+
