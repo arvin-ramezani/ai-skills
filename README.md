@@ -66,6 +66,14 @@ Acts as the orchestration engineer for explicitly invoked software implementatio
 
 Location: [`skills/codex-orchestration`](skills/codex-orchestration)
 
+### Task Reporting
+
+Produces an evidence-based standalone English HTML task report without requiring orchestration, or prepares worker evidence handoffs. The original Cezar/Codex worker contract remains a proposal until runner experiments confirm it.
+
+Location: [`skills/task-reporting`](skills/task-reporting)
+
+For ChatGPT with GitHub access, ask: "Read my [task-reporting skill](https://github.com/arvin-ramezani/ai-skills/blob/main/skills/task-reporting/SKILL.md) and apply it to this task." Load its linked references as needed. This is explicit retrieval, not automatic skill installation.
+
 ## Distribution model
 
 `skills/<skill-name>/` is the catalog/source layout. Each skill is a portable, self-contained package with `SKILL.md` and its direct references.
@@ -155,6 +163,8 @@ skills/
   ux-flow-designer/
   react-19/
   test-engineering/
+  codex-orchestration/
+  task-reporting/
 scripts/
   install_skill.py
   package_skill.py
