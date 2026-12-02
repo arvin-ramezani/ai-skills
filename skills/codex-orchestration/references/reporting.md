@@ -28,6 +28,8 @@ The Command Center supplies the outcome, final revision or diff, criteria, worke
 
 Write one standalone English `task-report.html` in the task's designated artifact location, or in a fresh task-specific folder outside the checkout when no location is designated. Use inline CSS, escape evidence text, and keep the page readable offline and on a phone. Return its link or absolute path. The Command Center uses the same structure in chat if file output is unavailable.
 
+Use dark mode by default, regardless of system preference, unless the user requests another theme. Prioritize readability: clear typography, comfortable spacing, strong contrast for text and diagrams, and readable status labels. Keep the design simple.
+
 1. Start with one sentence on the outcome and the candidate. Count each criterion once.
 2. Draw a small diagram of the implemented behavior. Label any expected path whose implementation or verification is incomplete. For a blocked task with no implemented behavior, show where work stopped.
 3. Put criterion results, evidence references, failure and rerun history, and separate review verdicts in an expandable Evidence section.
