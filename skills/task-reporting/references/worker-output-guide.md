@@ -57,3 +57,7 @@ Identify how a later Cezar step can retrieve these records after a worker exits 
 
 [Reporting approach shown by Maximilian at 17:27](https://www.youtube.com/watch?v=Jesl78tutnY&t=1047s)
 
+
+## Owner reporting preference
+
+Use dark mode by default, regardless of system preference, unless the user requests another theme. Prioritize readability: clear typography, comfortable spacing, strong contrast for text and diagrams, and readable status labels. Keep the design simple.

@@ -38,3 +38,7 @@ open_items:
 4. End with one action and an owner for each open item. Identify any decision the reader needs to make.
 
 Use `<html lang="en" dir="ltr">`, inline CSS, and a layout that fits a phone. Escape evidence text before inserting it into HTML. Attach the finished file or provide its download link. In a local workflow, provide the actual path to the saved file.
+
+## Owner reporting preference
+
+Use dark mode by default, regardless of system preference, unless the user requests another theme. Prioritize readability: clear typography, comfortable spacing, strong contrast for text and diagrams, and readable status labels. Keep the design simple.
