@@ -43,6 +43,10 @@ These rules override convenience. If the repository cannot satisfy them safely, 
 - Reuse project tooling and conventions. Add dependencies only when justified.
 - Treat tests as production code: readable, focused, deterministic, and easy to change.
 
+## Delegated test writing
+
+When working as a test-writing agent in a software-delivery workflow, follow that workflow's stage prerequisites and execution permissions. Test writing does not itself authorize running checks. Execute tests only when execution is separately assigned and authorized, and return the candidate identity, test files and cases written, execution status, and any open action. The coordinator accepts the deliverable before dependent verification begins.
+
 ## Select the workflow
 
 For a trivial task—fixing one test, adding one meaningful assertion, covering a small pure function, or updating a test after a harmless refactor—use:
