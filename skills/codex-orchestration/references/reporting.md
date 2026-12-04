@@ -26,7 +26,9 @@ Adapted from the supplied `task-report-handoff.md`.
 
 The Command Center supplies the outcome, final revision or diff, criteria, worker evidence, review verdicts, and open actions. Include source references for any behavior in the diagram. Preserve failed attempts and reruns in order. If the task stopped early, include the work reached and the blocker.
 
-Write one standalone English `task-report.html` in the task's designated artifact location, or in a fresh task-specific folder outside the checkout when no location is designated. Use inline CSS, escape evidence text, and keep the page readable offline and on a phone. Return its link or absolute path. The Command Center uses the same structure in chat if file output is unavailable.
+When assigned as the Report agent by codex-orchestration, write only the report draft to the attempt-specific location supplied by the Command Center. Include the candidate identity in the draft and return its path. Do not write, replace, or publish `task-report.html`. The Command Center checks the candidate and confirms obsolete workers cannot write to the draft or final destination before publishing one accepted report.
+
+When this reporting skill is used independently, write one standalone English `task-report.html` in the task's designated artifact location, or in a fresh task-specific folder outside the checkout when no location is designated. Use inline CSS, escape evidence text, and keep the page readable offline and on a phone. Return its link or absolute path. The Command Center uses the same structure in chat if file output is unavailable.
 
 1. Start with one sentence on the outcome and the candidate. Count each criterion once.
 2. Draw a small diagram of the implemented behavior. Label any expected path whose implementation or verification is incomplete. For a blocked task with no implemented behavior, show where work stopped.

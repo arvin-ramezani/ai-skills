@@ -31,11 +31,14 @@ Allowed actions / verification owner:
 Baseline / candidate version:
 Workspace or artifact location:
 Coordinator:
-Workers: <role, actual ID, host, scope, ownership, status, last cursor>
+Workers: <role, attempt ID, actual worker ID, host, scope, ownership, status, last cursor, accepted/rejected result and candidate>
+Invalidated attempts: <attempt ID, worker ID, invalidation reason, stop requested, termination confirmed or isolated destinations, late-result disposition>
+Candidate gates: <candidate ID, gate, accepted/pending/failed/omitted, evidence reference, invalidated by candidate change if applicable>
+Write risks: <worker/process, writable destinations, affected candidate/evidence/report, containment action and evidence, unresolved risk owner>
 Confirmed facts: <source and version>
 Decisions: <decision, authority, rationale>
 Unresolved questions / blockers:
-Verification: <command/check, executor, version, result, evidence>
+Verification: <candidate ID, command/check, executor, version, result, evidence>
 Next action:
 ```
 
@@ -55,9 +58,10 @@ Across hosts or cloud/local boundaries, transfer through an accessible authorize
 
 1. Read the latest authoritative state and user instruction.
 2. Verify current source/artifact versions and existing worker status.
-3. Identify uncommitted work and partially completed actions.
-4. Resolve stale reports or conflicting decisions using source evidence.
-5. Resume the smallest pending action; do not replay completed mutations.
-6. Update state and report any unresolved uncertainty.
+3. Identify uncommitted work and partially completed actions. Reconcile every invalidated worker attempt and late result against its recorded candidate and disposition.
+4. Reconcile candidate-specific accepted, pending, failed, and omitted gates with their evidence. Reopen gates affected by a candidate change.
+5. Reconcile outstanding write risks, including workers or processes that may still write and the evidence for termination or isolation. Keep replacement work and report publication pending while affected write safety is unverified.
+6. Resume the smallest pending action only after its prerequisites and write-safety conditions are confirmed. Do not replay accepted work or treat an unaccepted completed result as accepted.
+7. Update state and report any unresolved uncertainty.
 
 A failed read, unavailable worker, or missing file is a blocker for dependent work, not permission to invent its contents.
