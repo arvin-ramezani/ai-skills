@@ -13,7 +13,7 @@ Status: audit and requirements proposal for [roadmap #14](https://github.com/arv
 
 The owner requested a documentation-driven first version: no new Python, Node.js, application, database or API service dependency. Existing optional installation/packaging tools are not removed.
 
-The audit compares the actual owner-supplied Conductor v0.3 proposal and checked-in Codex conventions, not assumed parity. Neither a proposed policy nor this audit overrides active task approvals. Public documents contain generalized findings only; private execution evidence and the original owner policy are not republished here.
+The audit compares Conductor v0.3, adopted by explicit owner instruction on 2026-12-10, with checked-in Codex conventions. Adoption applies to future tasks and remaining verification/review stages of existing tasks without expanding approved scope or restarting completed implementation. The original document's proposal label predates adoption. Owner authorization is established; actual runtime compliance and installation are not verified by this audit. The proposed shared framework remains unapproved and does not override active task approvals. Public documents contain generalized findings only; private execution evidence, adoption messages and the original policy are not republished here.
 
 Phase 2 should resolve the decision register and write independently reviewed canonical specifications. Recheck current main and provisional PRs before migration. This phase does not create a runtime skill, install anything, change existing skill instructions, or close the parent roadmap.
 

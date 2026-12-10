@@ -28,7 +28,7 @@ Finding: no dedicated visual design-quality skill in this snapshot. A UI/UX revi
 - [Shared state](../../../skills/codex-orchestration/references/shared-state.md): explicit coordinator-owned state, isolation of external resources, cross-host handoffs.
 - [Prompt patterns](../../../skills/codex-orchestration/references/prompt-patterns.md): scoped executor, worker and reviewer prompts.
 - [Reporting](../../../skills/codex-orchestration/references/reporting.md) and [standalone worker contract](../../../skills/task-reporting/references/worker-output-guide.md): criterion-linked evidence, separate unexecuted/missing/conflicting states and HTML output.
-- Owner-supplied ORCHESTRATION-v0.3.md: inspected actual Sections 1–12; file SHA-256 `07af56e78973bb9f9b974304c7eefaea7061d9525cdaebd344bcbed0ebb6cc44`. Status in document: proposed replacement; adoption only with owner approval. Original remains owner-controlled, not committed publicly.
+- Owner-supplied ORCHESTRATION-v0.3.md: inspected actual Sections 1–12; file SHA-256 `07af56e78973bb9f9b974304c7eefaea7061d9525cdaebd344bcbed0ebb6cc44`. Historical status in file: proposed replacement pending owner approval. Subsequent explicit owner instruction (2026-12-10) adopted v0.3 for future tasks and remaining verification/review stages, preserving existing approvals, task boundaries, execution history and repository state. This is the governing Conductor baseline; runtime compliance is unverified, and the shared framework is still a proposal. Original policy and authorization remain owner-controlled, not committed publicly.
 
 ## Packaging and repository conventions
 
