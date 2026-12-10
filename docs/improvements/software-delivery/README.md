@@ -9,6 +9,8 @@ Status: audit and requirements proposal for [roadmap #14](https://github.com/arv
 - [Preservation and decision register](decisions.md): rule-level migration constraints, conflicts and recommendations awaiting approval.
 - [Requirements and risks](requirements.md): goals, exclusions, boundary conditions and proposed acceptance scenarios for specification.
 
+Phase 2: [draft canonical specifications](../../specifications/software-delivery/README.md) (review and owner approval pending; not governing policy).
+
 ## Phase 1 disposition
 
 The owner requested a documentation-driven first version: no new Python, Node.js, application, database or API service dependency. Existing optional installation/packaging tools are not removed.
