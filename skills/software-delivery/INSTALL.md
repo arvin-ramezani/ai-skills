@@ -1,0 +1,40 @@
+# Install, retrieve or invoke Software Delivery
+
+This guide is for the source checkout. The neutral ZIP excludes this file. Keep its complete contents together; the workflow itself needs no Python, Node.js, plugin, service, or new executable.
+
+## Choose and record the pin
+
+Use a reviewed full Git commit SHA (for a candidate, the exact delivery PR HEAD). Verify the checkout with `git rev-parse HEAD`; do not test a moving branch name or merely match the version string. Record the repository, full commit SHA, package path, `SKILL.md` version, and governing policy in task state. Optionally add an archive checksum to identify the copy. A checksum or installation alone is not policy adoption. See [versioning and rollback](CHANGELOG.md).
+
+## Manual copy without scripts
+
+1. Obtain the file tree at the chosen immutable Git revision, through a checkout or downloaded source. If starting with the neutral ZIP, extract into a single directory named `software-delivery`, keeping `SKILL.md` at that directory's root.
+2. Copy the full directory to an isolated project's `.agents/skills/software-delivery/`. Use the same layout on Windows, macOS or Linux: `<project>/.agents/skills/software-delivery/SKILL.md`. The user-level alternative is `~/.agents/skills/software-delivery/` (PowerShell: `$HOME/.agents/skills/software-delivery/`) **only** for authorized installs in a client that supports it; not for this manual evaluation.
+3. Preserve the folder structure: `SKILL.md`, `references/`, `adapters/`, `templates/` and `CHANGELOG.md`. A source copy may also contain this guide; nothing required by the runtime links to it. Do not copy just the entry point, flatten links, or keep parallel vendor-specific copies.
+
+## Optional repository tools
+
+From the exact source checkout's root, substitute an actual disposable project path (example shown in PowerShell; quote paths on other shells as well):
+
+```powershell
+python scripts/install_skill.py software-delivery --project "D:\sandbox\delivery-fixture"
+python scripts/package_skill.py software-delivery
+```
+
+The installer **replaces the selected skill directory**, not other skills. Back up the prior verified copy before any intentionally authorized replacement. Do not use a global or active project destination for these checks. The ZIP is `dist/software-delivery.zip` with `SKILL.md` at the archive root; don't commit it. The packager checks direct entry-point links, not nested reference/anchor validity; inspect those separately when validating a package. A successful copy or ZIP build doesn't prove discovery, invocation, independent worker access, or runtime acceptance.
+
+## Select the actual route
+
+| Host | How to provide and invoke the chosen version |
+| --- | --- |
+| Codex desktop / CLI | Where the actual client discovers `.agents/skills`, start from the intended project. In desktop use the exposed skill selector; in eligible CLI/IDE clients use `$software-delivery` or the supported skill picker. Confirm the selected copy and pin: two same-name copies are not merged. Inspect actual permissions and [Codex adapter](adapters/codex.md). |
+| Codex Cloud | Supply the exact package through the authorized task checkout/environment. Current and Legacy differ; check actual setup, access and controls. Don't assume the package, local machine or worker tools are shared with Desktop or CLI. |
+| Conductor | Provide the complete pinned Markdown tree in an accessible checkout or as attachments preserving the path mapping. Ask Conductor to read it and apply it **only to a specifically authorized task or evaluation**. If it is unavailable in that host, provide the sources explicitly; no presumed upload, auto-sync or replacement of its current adopted policy. [Conductor adapter](adapters/conductor.md). |
+| ChatGPT Work | Use the eligible workspace's skill-discovery/upload controls only if actually available and permitted; otherwise supply the pinned Markdown as above. Verify real native hosted worker/runtime access before assigning independent work. Separately authorized desktop tasks are not Work subagents. [ChatGPT adapter](adapters/chatgpt.md). |
+| Ordinary ChatGPT | Attach the complete pinned Markdown or provide exact-revision repository links and ask the assistant to read needed references it can access. State the task and boundaries. Use a real manual worker handoff if native independent tools aren't exposed and policy allows it. No implied shell, parallelism, background work or installation. |
+
+[Official Build Skills guidance](https://learn.chatgpt.com/docs/build-skills) and [ChatGPT Skills availability](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) are not account-specific proof. ZIP upload, where a workspace actually exposes it, differs from manually reading files; neither grants authorization for project actions.
+
+## Optional owner evaluation after delivery
+
+Use the exact reviewed candidate and a disposable project with a small documentation fixture; do not activate this policy in active environments. Explicitly authorize the bounded evaluation only, no production writes, merge or deployment. Ask the coordinator to identify the exact package copy, select and justify a route, respect a missing approval or mandatory independent context, and record actual evidence with pass/blocked/skipped states. Verify the discovered or retrieved version, native worker identity where available, and manual fallback where not. Separate what was exercised from what was just documented. End without migrating or changing other skills; retain the prior package and task history. Representative real-project campaigns remain a separate evaluation phase.

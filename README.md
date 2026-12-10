@@ -60,6 +60,14 @@ Designs, implements, reviews, and maintains lean risk-based automated test suite
 
 Location: [`skills/test-engineering`](skills/test-engineering)
 
+### Software Delivery
+
+Coordinates explicitly requested software delivery through independent planning and review, bounded authoring and verification, exact-candidate evidence, and owner acceptance. One portable policy with thin Codex, Conductor, and ChatGPT adapters; no runtime installation scripts or infrastructure required.
+
+[Skill](skills/software-delivery/SKILL.md) · [Install, invoke, or retrieve](skills/software-delivery/INSTALL.md) · [Version and compatibility](skills/software-delivery/CHANGELOG.md) · [Approved baseline and status](docs/specifications/software-delivery/STATUS.md)
+
+The new skill is opt-in. It does not replace the separately versioned Codex Orchestration or standalone Task Reporting interfaces, or change any task's governing policy.
+
 ### Codex Orchestration
 
 Acts as the orchestration engineer for explicitly invoked software implementation tasks, coordinating eligible delivery roles through subagents, collecting evidence with simple worker handoffs, and producing a short visual task report by default, with plain-English role exclusions.
@@ -76,7 +84,7 @@ For ChatGPT with GitHub access, ask: "Read my [task-reporting skill](https://git
 
 ## Development roadmap
 
-[Software delivery framework — Phase 1 discovery](docs/improvements/software-delivery/README.md) records the audit, research, open policy decisions and proposed requirements for [issue #14](https://github.com/arvin-ramezani/ai-skills/issues/14). It is not an active skill or governing policy.
+[Software Delivery Framework status](docs/specifications/software-delivery/STATUS.md) links the [Phase 1 discovery](docs/improvements/software-delivery/README.md), [Phase 2 specifications](docs/specifications/software-delivery/README.md), and subsequent approval and integration records for [Issue #14](https://github.com/arvin-ramezani/ai-skills/issues/14). Discovery and specification snapshots are not active workflow instructions.
 
 ## Distribution model
 
@@ -145,7 +153,7 @@ The package keeps `SKILL.md` at the ZIP root, validates required frontmatter and
 
 For ChatGPT accounts/workspaces that expose uploaded Skills, the same neutral ZIP can be uploaded through **Plugins → Skills → Create → Upload from your computer**. ChatGPT upload is one consumer path; it is not the canonical repository installation model.
 
-See [`skills/software-architecture-advisor/INSTALL.md`](skills/software-architecture-advisor/INSTALL.md) for details.
+See [`skills/software-architecture-advisor/INSTALL.md`](skills/software-architecture-advisor/INSTALL.md) for details. For Software Delivery, see its [route-specific setup and limits](skills/software-delivery/INSTALL.md); archive compatibility alone does not establish that a given ChatGPT account can upload or invoke it.
 
 Generated archives under `dist/` are local build artifacts and are not committed.
 
@@ -167,6 +175,7 @@ skills/
   ux-flow-designer/
   react-19/
   test-engineering/
+  software-delivery/
   codex-orchestration/
   task-reporting/
 scripts/

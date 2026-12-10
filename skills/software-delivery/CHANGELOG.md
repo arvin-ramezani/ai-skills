@@ -1,0 +1,24 @@
+# Versions and compatibility
+
+## 0.1.0 — initial candidate
+
+- Introduces one self-contained Software Delivery entry, focused policy references, thin host adapters, and Markdown state, plan, report and log templates.
+- Documents exact-version retrieval, optional installer and neutral archive paths for controlled distribution. A package version is not a published release or active policy.
+- Retains `codex-orchestration`, `test-engineering`, `task-reporting`, and other existing skills unchanged. No alias, wrapper, migration or mandatory sibling dependency.
+
+## Choosing an interface
+
+| Interface | Compatibility boundary |
+| --- | --- |
+| `software-delivery` | Explicitly select this package for an adopted, pinned task. Canonical Markdown with optional HTML from the same evidence. See [entry](SKILL.md). |
+| `$codex-orchestration` | Continue to use the existing separately versioned legacy entry when it governs the task. This candidate does not redirect that invocation or reinterpret its workflow/reporting defaults. |
+| Standalone `task-reporting` | Current HTML interface and evidence contracts stay unchanged. Optional specialist use does not alter this package's canonical outcome. |
+
+Host discovery, uploads, native delegation, separate desktop work and command execution vary. [Codex](adapters/codex.md), [Conductor](adapters/conductor.md), and [ChatGPT](adapters/chatgpt.md) describe conditional routes, not verified account support. Static checks and disposable package tests do not establish end-to-end invocation; use exact-candidate evidence to distinguish exercised capabilities from NOT RUN.
+
+## Upgrade and rollback
+
+1. Record the human version and exact immutable source SHA plus skill path, and identify the selected installed/retrieved copy. Keep a recoverable copy of the prior verified package and any task pins. Do not use “latest” as a reproducible version.
+2. Examine changes and upstream/compatibility impact before replacement. Verify the selected package and actual route in isolation; explicitly authorize adoption only after review and evidence. Obtain separate authority before migrating active tasks or changing legacy consumers.
+3. For an approved active migration, record prior and new pins, authority, impact and reason. Keep scope, approvals, findings and prior evidence intact; reopen and rerun affected gates. Keep unaffected tasks on their original pins. If pin recovery fails, block its dependent work unless there is a reviewed, explicitly approved migration.
+4. To roll back, restore only the earlier verified package/copy and explicit task pin; check discovery or retrieval selects it, reassess affected gates, and record the change. Do not undo unrelated source changes or silently alter task history.
