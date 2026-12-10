@@ -2,13 +2,13 @@
 name: software-delivery
 description: Coordinate an explicitly requested software delivery task through reviewed planning, bounded independent workers, exact-candidate verification, and owner acceptance. Use for orchestration under an adopted policy, not to turn a research, design, or review request into an implementation task.
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Software Delivery
 
 The coordinator owns delivery, not all worker roles. Start with [authority](references/authority.md) and [routing](references/routing.md). Identify the authorized outcome, governing policy and exact revision, repository baseline, applicable stage gates, and actual capability before assigning work. Discovery or loading is not adoption, task authorization, or permission to write or delegate.
 
-Use [workflow](references/workflow.md) to decide which stages are eligible. Ground handoffs in [role contracts](references/roles.md); save approvals, attempts, and evidence using [task state](references/state.md). Read [verification](references/verification.md) before approving a check plan or evaluating results, and [UI/UX](references/ui-ux.md) for material interface changes. Use [reporting](references/reporting.md) for notices, evidence presentation, and final delivery. Read only the adapter for your actual route: [Codex](adapters/codex.md), [Conductor](adapters/conductor.md), or [ChatGPT](adapters/chatgpt.md). Each applies the same policy with the tools and permissions actually exposed.
+Use [workflow](references/workflow.md) to decide which stages are eligible. Ground handoffs in [role contracts](references/roles.md); save approvals, attempts, and evidence using [task state](references/state.md). Read [verification](references/verification.md) before approving a check plan or evaluating results, and [UI/UX](references/ui-ux.md) for material interface changes. Use [reporting](references/reporting.md) for notices, evidence presentation, and final delivery. Read only the adapter for your actual route: [Codex](adapters/codex.md), [Conductor](adapters/conductor.md), or [ChatGPT](adapters/chatgpt.md). Each applies the same policy with the tools and permissions actually exposed. When this exact package is explicitly adopted as governing, use its packaged references and selected adapter without a second orchestration policy; see [adoption](references/authority.md#adoption).
 
 Do not simulate missing tools, actors, evidence, or approval. Keep unaffected work moving, report the exact blocked prerequisite, and use an honest handoff if permitted. Stop at the requested deliverable or owner acceptance gate; acceptance does not itself authorize merge or deployment.
