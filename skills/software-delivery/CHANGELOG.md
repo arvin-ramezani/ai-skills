@@ -4,6 +4,7 @@
 
 - Introduces one self-contained Software Delivery entry, focused policy references, thin host adapters, and Markdown state, plan, report and log templates.
 - Documents exact-version retrieval, optional installer and neutral archive paths for controlled distribution. A package version is not a published release or active policy.
+- Clarifies that explicitly authorized Conductor-on-Dot tasks use native Dot workers, not Codex. The general D06 default and separate host adapters are unchanged.
 - Retains `codex-orchestration`, `test-engineering`, `task-reporting`, and other existing skills unchanged. No alias, wrapper, migration or mandatory sibling dependency.
 
 ## Choosing an interface
