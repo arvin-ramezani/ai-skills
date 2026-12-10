@@ -1,0 +1,30 @@
+# Durable task records
+
+Use a task artifact location accessible to intended readers, separate from production source unless expressly authorized. One possible layout: execution-reports/<repository>/<task-id>/ with the four Markdown records below and evidence/ for manifests, raw logs, captures and isolated drafts. Do not copy secrets or private references into public handoffs or artifacts. Preserve mandatory files even for small tasks; link shared facts rather than repeat them.
+
+| Record | Retain |
+| --- | --- |
+| [STATE](../templates/STATE.md) | Coordinator-owned current snapshot: ID, goal, scope/exclusions, source authority, policy/skill pins, base/branch/PR/candidate, dependencies, risk route, gates, approvals, open decisions, actual attempts, blockers, timestamp and next owner/action. |
+| [PLAN](../templates/PLAN.md) | Version/identity; goal, authorities, scope, risks, source/base/dependencies, checkpoints, ownership, criteria and methods, approved check coverage, rollback, verdict/findings and approval references. Preserve reviewed versions. |
+| Approval | Actual owner instruction or accessible reference with timestamp, exact version/candidate/decision, scope and conditions, superseded or denied decision where applicable. |
+| Attempt | Task, role, actual session/host (unavailable if not exposed), attempt ID, scope/permissions/paths, baseline or candidate, lifecycle, waits/last cursor, inspected result acceptance or rejection, invalidation reason, containment evidence, next action. |
+| Evidence manifest | Criterion/gate ID, repository and full revision/tree/diff, actor/role/attempt, kind (observed / worker-reported / planned), command/method/environment, timestamp, output/exit/counts, raw evidence link, limitations, stale flag and rationale. Can be a section rather than separate file. |
+| Finding | Stable ID, class/severity, candidate, location/state, evidence, impact/contract, fix and verification, owner, attempted corrections and review-thread reference. |
+| [EXECUTION-LOG](../templates/EXECUTION-LOG.md) | Append-only UTC sequence of assignments, approvals, observed actions/outcomes, changes, failures, retries, corrections and evidence. Append dated amendments instead of rewriting history. |
+| [REPORT](../templates/REPORT.md) | Candidate/version-linked human outcome, evidence and next decisions. Drafts get an attempt-specific destination and frozen evidence snapshot; no reporter publication right. |
+
+## Worker handoff
+
+Return task, role and actual attempt identity, candidate or exact working diff, scope touched and one result/evidence reference per assigned criterion touched. Identify omitted work and unavailable fields. For failure/correction include prior finding, what happened, actual evidence, affected gate and responsible next owner. Deliver warnings and limitations; do not imply authored tests were executed or use a green assertion count as an approval. Coordinator checks against authorized scope and live candidate; keep earlier failure evidence even if superseded. On recovery use [workflow](workflow.md), not memory of approvals or guesses about worker status.
+
+## Status vocabulary
+
+| Layer | Distinctions |
+| --- | --- |
+| Stage | PENDING (not yet eligible/accepted), RUNNING (actually dispatched), ACCEPTED (inspected valid deliverable), FAILED, BLOCKED, NOT RUN with reason, N/A with rationale. A valid failure report can be ACCEPTED while its gate fails. |
+| Attempt | REQUESTED, STARTING, RUNNING, NEEDS INPUT, COMPLETED, FAILED, CANCELLED, deliberately INVALIDATED; wait timeout is an observation, not a lifecycle state. |
+| Gate | Pending/unverified until sufficient evidence, then PASS / FAIL / BLOCKED / NOT RUN / N/A; plan verdict APPROVED / CHANGES REQUIRED / BLOCKED, independent review PASS / CHANGES REQUIRED / BLOCKED. Record owner decisions separately. |
+| Criterion | Verified / Failed / Not run / Unverified / Conflicting evidence. Count each criterion once. |
+| Task | IN PROGRESS, CHANGES REQUIRED, BLOCKED, AWAITING OWNER ACCEPTANCE, ACCEPTED (only actual acceptance of the exact candidate). |
+
+A passed gate, accepted worker output and satisfied prerequisite are distinct. Log policy-permitted omission separately with acceptance impact; never turn deferrals or missing evidence into PASS. If candidate changes, mark stale evidence/attempts and reopen affected gates using [workflow](workflow.md#stage-eligibility).
