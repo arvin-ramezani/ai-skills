@@ -28,12 +28,18 @@ The installer **replaces the selected skill directory**, not other skills. Back 
 | Host | How to provide and invoke the chosen version |
 | --- | --- |
 | Codex desktop / CLI | Where the actual client discovers `.agents/skills`, start from the intended project. In desktop use the exposed skill selector; in eligible CLI/IDE clients use `$software-delivery` or the supported skill picker. Confirm the selected copy and pin: two same-name copies are not merged. Inspect actual permissions and [Codex adapter](adapters/codex.md). |
-| Codex Cloud | Supply the exact package through the authorized task checkout/environment. Current and Legacy differ; check actual setup, access and controls. Don't assume the package, local machine or worker tools are shared with Desktop or CLI. |
+| Codex Cloud | Supply the exact package through the authorized task checkout/environment. Current and Legacy differ; check actual setup, access and controls. Don't assume the package, local machine or worker tools are shared with Desktop or CLI. Invoke through an exposed selector if supported, or use the pinned handoff below. |
 | Conductor | Provide the complete pinned Markdown tree in an accessible checkout or as attachments preserving the path mapping. Ask Conductor to read it and apply it **only to a specifically authorized task or evaluation**. If it is unavailable in that host, provide the sources explicitly; no presumed upload, auto-sync or replacement of its current adopted policy. [Conductor adapter](adapters/conductor.md). |
-| ChatGPT Work | Use the eligible workspace's skill-discovery/upload controls only if actually available and permitted; otherwise supply the pinned Markdown as above. Verify real native hosted worker/runtime access before assigning independent work. Separately authorized desktop tasks are not Work subagents. [ChatGPT adapter](adapters/chatgpt.md). |
+| ChatGPT Work | Use the eligible workspace's skill-discovery/upload controls only if actually available and permitted; otherwise supply the pinned Markdown as above. Verify real native hosted worker/runtime access before assigning independent work. Select the pinned skill if the picker is available, or use the pinned handoff below. Separately authorized desktop tasks are not Work subagents. [ChatGPT adapter](adapters/chatgpt.md). |
 | Ordinary ChatGPT | Attach the complete pinned Markdown or provide exact-revision repository links and ask the assistant to read needed references it can access. State the task and boundaries. Use a real manual worker handoff if native independent tools aren't exposed and policy allows it. No implied shell, parallelism, background work or installation. |
 
 [Official Build Skills guidance](https://learn.chatgpt.com/docs/build-skills) and [ChatGPT Skills availability](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) are not account-specific proof. ZIP upload, where a workspace actually exposes it, differs from manually reading files; neither grants authorization for project actions.
+
+## Pinned invocation handoff
+
+For Codex Cloud, ChatGPT Work, or any other route without a confirmed selector, supply the whole pinned package in the authorized workspace or as accessible files and paste:
+
+> Read the pinned `software-delivery/SKILL.md` entry (under `skills/` in the source checkout) and the required linked references from `<repository>` at `<full commit SHA>`. Confirm the actual loaded version, source pin, and supported execution route. Apply it only to `<bounded authorized task and permissions>`. If you cannot establish the exact source, authorized route or required independence, stop dependent work and name the missing prerequisite. Do not treat retrieval as an installation or approval to adopt the policy for other tasks.
 
 ## Optional owner evaluation after delivery
 
