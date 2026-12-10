@@ -39,7 +39,7 @@ Apply plain-English exclusions before dispatch, under [Codex conventions, Opt-ou
 | Don't run security review | Omit security review only where policy permits; record NOT RUN and risk. A mandatory security review remains pending/blocked, not passed. |
 | Delegation excluded only | Do not spawn workers; coordinator may perform otherwise authorized work only where policy permits. Do not equate this exclusion with excluding the task or its mandatory independent verification/review. For required separate sessions provide a manual handoff and keep gate pending until real independent evidence arrives. |
 
-An authorized omission is an eligibility exception only for the specific optional stage/check, with authority, reason and residual risk recorded. It is not a PASS and does not change the remaining prerequisites in [workflow](workflow.md). Preserve explicit Conductor task-specific deferrals only within owner authority and mandatory repository/safety constraints. D01/D03/D04/D06 remain open.
+An authorized omission is an eligibility exception only for the specific stage/check that governing policy permits omitting or deferring, with authority, reason, residual risk and effect on dependent stages recorded. It is not a PASS and does not change other prerequisites in [workflow](workflow.md). Preserve Conductor's explicit owner deferral of the independent UI/UX gate under §6.2: disclose incomplete coverage and whether owner acceptance remains blocked; no deferral can override an essential safety/correctness or mandatory repository/security gate. D01/D03/D04/D06 remain open.
 
 ## Planning and acceptance
 
