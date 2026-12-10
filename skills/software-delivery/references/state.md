@@ -26,6 +26,6 @@ Return task, role and actual attempt identity, candidate or exact working diff, 
 | Attempt | REQUESTED, STARTING, RUNNING, NEEDS INPUT, COMPLETED, FAILED, CANCELLED, deliberately INVALIDATED; wait timeout is an observation, not a lifecycle state. |
 | Gate | Pending/unverified until sufficient evidence, then PASS / FAIL / BLOCKED / NOT RUN / N/A; plan verdict APPROVED / CHANGES REQUIRED / BLOCKED, independent review PASS / CHANGES REQUIRED / BLOCKED. Record owner decisions separately. |
 | Criterion | Verified / Failed / Not run / Unverified / Conflicting evidence. Count each criterion once. |
-| Task | IN PROGRESS, CHANGES REQUIRED, BLOCKED, AWAITING OWNER ACCEPTANCE, ACCEPTED (only actual acceptance of the exact candidate). |
+| Task | IN PROGRESS, CHANGES REQUIRED, BLOCKED, AWAITING OWNER ACCEPTANCE, ACCEPTED (only actual acceptance of the exact candidate). Track active, queued and blocked scheduling separately where safe concurrency is unavailable. |
 
 A passed gate, accepted worker output and satisfied prerequisite are distinct. Log policy-permitted omission separately with acceptance impact; never turn deferrals or missing evidence into PASS. If candidate changes, mark stale evidence/attempts and reopen affected gates using [workflow](workflow.md#stage-eligibility).
