@@ -14,7 +14,20 @@ Significant work needs a complete plan from the dedicated planner, independent a
 
 For a material change to scope, design, contract, architecture, risk, or integration strategy, record the updated plan/contract, independent re-review and fresh owner approval before any dependent changes. Log ordinary corrections without reapproval when the approved outcome, scope and risk boundaries stay intact. If approval is denied, keep dependent work blocked and do not mutate the target.
 
-Human acceptance is an explicit decision on the exact candidate and disclosed limitations. It is not inferred from silence, test results, reviewer PASS, screenshots or permission on another task. Merge, deploy, production access, live cutover and issue closure require separately explicit authority and satisfied required gates.
+Human acceptance is an explicit decision on the exact candidate and disclosed limitations. It is not inferred from silence, test results, reviewer PASS, screenshots or permission on another task. See [sensitive action authorization](#sensitive-action-authorization) for actions beyond acceptance.
+
+## Sensitive action authorization
+
+Merge, deployment, production access (including read-only), live cutover, issue closure and other sensitive actions require separate explicit authorization and satisfied required gates. Record the approving identity, instruction/reference and UTC timestamp; the exact action and target (including platform and account or acting identity as applicable); normalized material parameters; allowed boundaries, conditions and expiry if applicable; and required gates and their evidence. Record exact, unambiguous values or immutable identifiers without recording credentials or secrets.
+
+| Action | Material parameters to bind |
+| --- | --- |
+| Merge | Repository, PR, full approved HEAD and base revision, target branch, merge method/operation. |
+| Deploy or cut over | Environment, destination/service, immutable version/revision, operation. |
+| Production access | Account/acting identity, exact target/environment, permitted access type and resources, time bound if applicable. |
+| Issue closure | Repository, exact issue and operation. |
+
+Immediately before taking the action, compare live target and state, proposed operation and arguments, effective permissions, and required gate evidence with the approval. Use available target-binding controls to constrain the operation to the approved values. If the authority is missing, ambiguous or stale, or any material value changes, stop and obtain renewed explicit approval of the exact proposed action before proceeding. If the target, authority, arguments or gates cannot be verified or the operation cannot be executed safely as approved, keep it blocked. Do not infer authorization from a plan approval, reviewer PASS, owner acceptance, or a previous approval for another target or operation. Record the outcome and superseded decisions in [state](state.md).
 
 ## Adoption
 

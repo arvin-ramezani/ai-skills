@@ -7,13 +7,19 @@
 - Repository / issue / PR / branch / base / exact candidate + tree or diff:
 - Route / current stage / prerequisites and dependencies (accepted or provisional):
 - Plan version / independent verdict / owner approval references and conditions:
-- Other decisions / owner acceptance (exact candidate) / separate action authority:
+- Other decisions / owner acceptance (exact candidate, approver, reference and UTC):
 - Blockers / next eligible stage / owner:
 - Plan, report, append-only log and raw evidence locations:
 
 | Gate | Candidate | Status, evidence, limitations and acceptance impact |
 | --- | --- | --- |
 | <gate ID> | | |
+
+Separate [sensitive action authorizations](../references/authority.md#sensitive-action-authorization) (no secrets):
+
+| Exact action / platform / target / account | Immutable revisions (if applicable) / normalized material parameters | Approver / reference / UTC | Boundaries / conditions / expiry / required gates and evidence | Status / live comparison / outcome / supersession |
+| --- | --- | --- | --- | --- |
+| <action ID> | | | | |
 
 | Role / actual session / host | Attempt / candidate | Scope / paths | Status / last cursor | Accepted output, invalidation, containment, next owner |
 | --- | --- | --- | --- | --- |
