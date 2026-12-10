@@ -28,6 +28,19 @@ Planner proposes route and rationale, independent plan reviewer validates when r
 
 Record every exclusion, reason, approving authority, residual risk and dependent gate effect. A waived optional check is NOT RUN (authorized deferral), not PASS. A mandatory gate that cannot safely be omitted is BLOCKED even if the owner requests unrelated progress. Do not reapply one task's exclusions to another.
 
+### Existing Codex exclusions (not new shared defaults)
+
+Apply plain-English exclusions before dispatch, under [Codex conventions, Opt-outs](../../../skills/codex-orchestration/references/conventions.md#software-delivery).
+
+| Exclusion | Effect and remaining prerequisites |
+| --- | --- |
+| Don't do planning | Skip planning only where existing policy permits; use supplied authoritative requirements and acceptance criteria. If insufficient or a mandatory plan/approval remains, block dependent authoring and surface the missing prerequisite. This does not relax Conductor's existing full-plan gate or decide D01. |
+| Test writing deferred | Skip both new test authoring and test corrections. Run authorized existing checks when eligible; if diagnosis requires a test edit, leave that correction blocked until separately authorized, do not dispatch a writer or shift the edit to the coordinator. |
+| Don't run security review | Omit security review only where policy permits; record NOT RUN and risk. A mandatory security review remains pending/blocked, not passed. |
+| Delegation excluded only | Do not spawn workers; coordinator may perform otherwise authorized work only where policy permits. Do not equate this exclusion with excluding the task or its mandatory independent verification/review. For required separate sessions provide a manual handoff and keep gate pending until real independent evidence arrives. |
+
+An authorized omission is an eligibility exception only for the specific optional stage/check, with authority, reason and residual risk recorded. It is not a PASS and does not change the remaining prerequisites in [workflow](workflow.md). Preserve explicit Conductor task-specific deferrals only within owner authority and mandatory repository/safety constraints. D01/D03/D04/D06 remain open.
+
 ## Planning and acceptance
 
 Under Conductor the dedicated planner produces a complete plan and observable criterion IDs; independent reviewer challenges assumptions, missing states, measurement proxies, dependencies, safety and scope. Plan verdicts: APPROVED / CHANGES REQUIRED / BLOCKED. Correct required findings and re-review the revised full plan. Present the entire final reviewed plan or accessible complete artifact, verdict, resolved findings, open decisions and blockers in the original conversation; require explicit approval of its version and material decisions before production. No summary/button-only approval. Codex retains applicable planning/approval rules pending D01; the proposed shared default preserves the full gate for significant work.

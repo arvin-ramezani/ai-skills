@@ -8,7 +8,13 @@ Define each criterion ID with source, observable behavior, scope/state, expected
 
 Test scope follows [Test Engineering](../../../skills/test-engineering/SKILL.md) and [mandatory database isolation](../../../skills/test-engineering/references/database-testing.md). Select lean behavior-based coverage for important risks, actual failure/authorization/integration boundaries and regression risk. Use the lowest meaningful level; avoid duplicated tests and framework/private-call assertions without contract. Test writers do not edit production or execute suites during independent authoring; verifier executes separately. Author self-checks may help but cannot substitute independent gates. Excluded authoring requires reason and applicable existing checks remain authorized only by plan/policy.
 
-For persistent stores, require positively identified test-only target, explicit test configuration, production-equivalent definitions and deterministic isolation/reset/seed; isolate workers or serialize. Fail closed before destructive cleanup if target uncertain. No production/staging/development data, secrets or live operations by default. Route failures through independent read-only diagnosis before corrections. Preserve valid assertions and actual approved expectations.
+### Mandatory database-backed test safety
+
+The linked Test Engineering database-testing.md §§1–8 is mandatory whenever integration/E2E tests touch a persistent application store; it is not a default that task authorization can override. Use a dedicated test-only environment or engine-appropriate isolated test boundary, provisioning one if missing and authorized; otherwise block. Never substitute development, staging, production or shared human-work data/stores for automated database tests. No production dumps. Explicitly load test configuration, positively identify the target as test-only and abort if safety cannot be established; guard before destructive reset/seed. Initialize using actual production-equivalent migrations/schema/indexes/constraints/configuration. For each mutating test establish known state before execution: verify target, clear/replace/isolate mutable state, seed minimal deterministic fixtures, then run; teardown is optional hygiene, never the sole isolation mechanism. Suite-level reset is acceptable only for read-only tests after setup or independently isolated per-test namespaces. Immutable suite reference data must not be mutable by tests. Use engine-appropriate parallel isolation or serialize; browser/process isolation alone does not isolate persistent server state. Preserve specialist rules on engine fidelity, seed discipline and local/CI safety.
+
+Accept database-backed verification only with recorded test store/environment, positive test-only proof (redact secrets), production-equivalent initialization/configuration, reset/seed strategy and frequency, mutating parallelism and isolation method or serialization, and remaining shared-state/cleanup risk. A passing command with uncontrolled starting state or missing safety evidence cannot satisfy the required verification gate. Stop unsafe execution and record BLOCKED; obtain missing evidence or safely re-run. Live operations are separate from automated database testing and never authorized by a test request.
+
+Route failures through independent read-only diagnosis before corrections. Preserve valid assertions and actual approved expectations. Apply deferred test correction exclusions in authority; a required unresolved test fix blocks its gate.
 
 ## Evidence by gate
 
@@ -16,7 +22,7 @@ For persistent stores, require positively identified test-only target, explicit 
 | --- | --- |
 | Static checks | Actual command, candidate, tool/environment version, exit/output, result and limits. Diff hygiene is not a test suite. |
 | Test authoring | Test file/case, criterion, coverage/exclusions and NOT RUN until execution evidenced. |
-| Automated execution | Command, environment, candidate, pass/fail/skip counts and reasons, output/failing case. |
+| Automated execution | Command, environment, candidate, pass/fail/skip counts and reasons, output/failing case. Database-backed execution additionally requires all mandatory database safety evidence above before gate acceptance. |
 | Exploratory browser QA | Running candidate, observed interaction/state, browser and environment; not Playwright unless used. |
 | Visual verification | Actual rendered captures, dimensions/endpoints, baseline/reference, comparison and limits. |
 | Independent UI/UX | Separate fidelity and experience-quality assessment and verdict. |
