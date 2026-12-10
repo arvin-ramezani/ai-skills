@@ -74,6 +74,10 @@ Location: [`skills/task-reporting`](skills/task-reporting)
 
 For ChatGPT with GitHub access, ask: "Read my [task-reporting skill](https://github.com/arvin-ramezani/ai-skills/blob/main/skills/task-reporting/SKILL.md) and apply it to this task." Load its linked references as needed. This is explicit retrieval, not automatic skill installation.
 
+## Development roadmap
+
+[Software delivery framework — Phase 1 discovery](docs/improvements/software-delivery/README.md) records the audit, research, open policy decisions and proposed requirements for [issue #14](https://github.com/arvin-ramezani/ai-skills/issues/14). It is not an active skill or governing policy.
+
 ## Distribution model
 
 `skills/<skill-name>/` is the catalog/source layout. Each skill is a portable, self-contained package with `SKILL.md` and its direct references.
