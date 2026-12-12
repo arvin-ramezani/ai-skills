@@ -1,0 +1,33 @@
+# Versions and compatibility
+
+## 0.2.0 — standalone governance candidate
+
+- Reconciles missing Conductor governance safeguards into this package, including separate workstream and worker ownership, qualified independent reviews, and required Markdown delivery. When explicitly adopted, its pinned entry, references, selected adapter and templates stand alone; no separate orchestration policy attachment is needed.
+- Preserves the shared D06 task-specific writer route and limits standing Dot authorization to a verified owner-and-Dot binding. Maintains exact PR and sensitive-action authorization boundaries.
+- Distinguish the exact reviewed candidate revision from the label. This entry is not a tag, release, owner acceptance, activation, or permission to migrate existing tasks. Legacy skill interfaces remain unchanged.
+
+## 0.1.0 — initial candidate
+
+Exact previously accepted package baseline: `4d2825bc26b1142b3e2a1c1ec9a18c9890b69e0d`.
+
+- Introduces one self-contained Software Delivery entry, focused policy references, thin host adapters, and Markdown state, plan, report and log templates.
+- Documents exact-version retrieval, optional installer and neutral archive paths for controlled distribution. A package version is not a published release or active policy.
+- Clarifies that explicitly authorized Conductor-on-Dot tasks use native Dot workers, not Codex. The general D06 default and separate host adapters are unchanged.
+- Retains `codex-orchestration`, `test-engineering`, `task-reporting`, and other existing skills unchanged. No alias, wrapper, migration or mandatory sibling dependency.
+
+## Choosing an interface
+
+| Interface | Compatibility boundary |
+| --- | --- |
+| `software-delivery` | Explicitly select this package for an adopted, pinned task. Canonical Markdown with optional HTML from the same evidence. See [entry](SKILL.md). |
+| `$codex-orchestration` | Continue to use the existing separately versioned legacy entry when it governs the task. This candidate does not redirect that invocation or reinterpret its workflow/reporting defaults. |
+| Standalone `task-reporting` | Current HTML interface and evidence contracts stay unchanged. Optional specialist use does not alter this package's canonical outcome. |
+
+Host discovery, uploads, native delegation, separate desktop work and command execution vary. [Codex](adapters/codex.md), [Conductor](adapters/conductor.md), and [ChatGPT](adapters/chatgpt.md) describe conditional routes, not verified account support. Static checks and disposable package tests do not establish end-to-end invocation; use exact-candidate evidence to distinguish exercised capabilities from NOT RUN.
+
+## Upgrade and rollback
+
+1. Record the human version and exact immutable source SHA plus skill path, and identify the selected installed/retrieved copy. Keep a recoverable copy of the prior verified package and any task pins. Do not use “latest” as a reproducible version.
+2. Examine changes and upstream/compatibility impact before replacement. Verify the selected package and actual route in isolation; explicitly authorize adoption only after review and evidence. Obtain separate authority before migrating active tasks or changing legacy consumers.
+3. For an approved active migration, record prior and new pins, authority, impact and reason. Keep scope, approvals, findings and prior evidence intact; reopen and rerun affected gates. Keep unaffected tasks on their original pins. If pin recovery fails, block its dependent work unless there is a reviewed, explicitly approved migration.
+4. To roll back, obtain explicit authority for the affected scope and restore only the earlier verified package/copy and exact pin. Check discovery or retrieval selects it, reassess affected gates, and retain prior approval and evidence records. Do not undo unrelated source changes or silently alter task history.

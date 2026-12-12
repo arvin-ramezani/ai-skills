@@ -1,0 +1,19 @@
+# Codex adapter
+
+Apply the same [authority](../references/authority.md), [workflow](../references/workflow.md), and [independence rules](../references/roles.md); this file maps capabilities, not approvals.
+
+## Codex Local
+
+For desktop, CLI or eligible IDE clients, verify actual client/version, sign-in and entitlement, the selected computer/project, repo/ref, worktree ownership, available runtime and artifacts, sandbox, approvals and controls for independent workers. A local checkout or a shared app does not establish independent write ownership. For ChatGPT Work Local, use the [Work Local route](chatgpt.md#work-local) instead; it is not Codex.
+
+For CLI, check installed help and use supported interactive worker controls or separate authorized sessions via commands such as `exec` and `resume` when exposed. Inspect actual events, status, exit and output; do not assume flags. A queue submission (even exit zero) may warn that resumption failed, and isn't a result collector. Retain the identity and cursor for the actual attempt.
+
+For separately authorized **Codex desktop tasks**, top-level task creation and messaging are not native child workers or universal APIs. Require explicit permission for creation and permitted messaging. Discover current controls/schema and actual host/project/worktree, approved model choice if relevant, ready IDs/cursors and output/evidence access. Verify real results, not just a queued or accepted request. Never assume an arbitrary existing chat can receive work.
+
+## Codex Cloud
+
+[Codex environments](https://learn.chatgpt.com/docs/environments/modes) distinguish local and cloud execution. Verify the eligible Cloud environment and setup (Current and Legacy are distinct), source/ref, sign-in/entitlement, runtime, action access and artifacts. Do not assume local projects, permissions or tooling are available there. An isolated cloud task environment does not establish per-worker filesystem isolation. Verify scoped paths, write ownership and shared resources before dispatch.
+
+For either route, verify actual spawn/message/wait/resume controls before assigning native workers. Use real worker IDs and have the coordinator collect actual outcomes.
+
+Document route proof as **documented**, **historical**, **current probe**, or **exercised**; note actual limitations. A role label or model name proves neither containment nor privileges. If required controls fail, return exact blocker or an authorized real [manual handoff](chatgpt.md#ordinary-chat-manual-route); do not silently substitute production authoring. See the [Agent Skills docs](https://learn.chatgpt.com/docs/build-skills), [subagents docs](https://learn.chatgpt.com/docs/agent-configuration/subagents), [Cloud environment docs](https://learn.chatgpt.com/docs/environments/cloud-environments), and [CLI reference](https://learn.chatgpt.com/docs/cli/reference) for documented capabilities, not account guarantees.
