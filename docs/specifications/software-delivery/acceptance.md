@@ -35,6 +35,19 @@ These are checks against the pinned standalone candidate, not runtime prerequisi
 | REQ-06/08/09/11, D05/D07/D09, E02/E09/E13/E16/E21/E22 | [UI/UX](../../../skills/software-delivery/references/ui-ux.md) and [reporting](../../../skills/software-delivery/references/reporting.md): do not pass misleading proxies, unexecuted coverage, unresolved conflicts or inadequate reviewer qualification. Missing reporter/failing file delivery does not waive mandatory artifacts; Conductor requires accessible Markdown plan, report and log outside tracked production source unless authorized. |
 | REQ-14, D10/D11, E01/E15 | [Entry](../../../skills/software-delivery/SKILL.md) and [versioning](../../../skills/software-delivery/CHANGELOG.md): exact pin and package contents must be retrievable. Reject a moving branch as an immutable pin and silent adoption or changed active-task policy. A bounded package-only fresh-context check is distinct from deferred live client/project evaluation. |
 
+## Independent authorship enforcement candidate (0.2.1)
+
+Additional review targets for the existing D04 / REQ-07 independence requirement. These supplement the historical snapshot; they are not executed live evaluations. The [runtime authoring boundaries](../../../skills/software-delivery/references/roles.md#production-and-test-authorship), [workflow](../../../skills/software-delivery/references/workflow.md), and [Codex adapter](../../../skills/software-delivery/adapters/codex.md) own enforcement.
+
+| ID | Scenario / required result |
+| --- | --- |
+| A01 | Production worker creates or changes a test, test-only fixture, helper, snapshot or configuration (including colocated tests or generated changes) → reject mixed output before integration; preserve unrelated changes, record provenance, recover eligible production work and use a distinct author for independent tests. |
+| A02 | Coordinator or production session changes roles, retries, or resumes a persistent goal and attempts to author tests after authoring production → reject; actual distinct contexts and exclusive ownership are required, not different role labels. Same model in separate real contexts is allowed. |
+| A03 | Required separate author unavailable, or test authoring/corrections explicitly deferred → do not let the production writer or coordinator substitute for the independent author; block affected prerequisite or record policy-permitted deferral. No fabricated PASS. |
+| A04 | Independent diagnosis identifies both production and test defects → separate authorized correction assignments; preserve valid assertions, integrate accepted scoped diffs and rerun affected independent gates. |
+| A05 | Production writer runs permitted existing checks without test changes → allowed self-check only; separate verifier remains required. Test author changes production or runs suites during authoring → reject affected output. |
+| A06 | Claimed separate authors but actual dirty diff or provenance is mixed/unknown → block acceptance of affected output until separated and evidenced. Existing untouched baseline tests are not retroactively invalidated. |
+
 ## Evaluation scenarios (later phases)
 
 For each scenario record pinned skill/policy revision, exact input prompt and task fixture, allowed route, actual worker identities/outputs, evidence, expected/observed transitions and verdict. Separate author static walkthrough from independent review or executed forward test. Record unsupported routes NOT RUN/BLOCKED. Prefer controlled non-production inputs and existing repository tools; no custom app required.

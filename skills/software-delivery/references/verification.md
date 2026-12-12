@@ -4,7 +4,7 @@
 
 For each criterion record ID and source, observable outcome, scope/state, expected and negative cases, method, responsible role and evidence. Quantitative criteria identify endpoints, units, range, relevant states and exceptions. Challenge proxies that can pass when the behavior fails; treat them as specification gaps. Do not invent thresholds.
 
-Select lean behavior-based regression checks at the lowest meaningful level for important outcomes, failure, authorization and integration risks. Avoid duplicated framework/private-call assertions that are not contract. Independent test writers author tests only and never run suites during authoring; a separate verifier independent of both writers executes authorized checks on the integrated candidate. Author self-checks are not independent verification. Execution remains NOT RUN absent actual execution proof. Respect [test-authoring/correction exclusions](routing.md).
+Select lean behavior-based regression checks at the lowest meaningful level for important outcomes, failure, authorization and integration risks. Avoid duplicated framework/private-call assertions that are not contract. Independent test writers author tests only, derive expected behavior from approved contracts, and never run suites during authoring; production writers cannot edit any automated test artifact. A separate verifier independent of both writers executes authorized checks on the integrated candidate. Apply the [authorship acceptance check](roles.md#production-and-test-authorship) before accepting test changes. Author self-checks are not independent verification. Execution remains NOT RUN absent actual execution proof. Respect [test-authoring/correction exclusions](routing.md).
 
 ## Database-backed test safety
 
@@ -21,7 +21,7 @@ Mandatory whenever integration or E2E touches a persistent application store, re
 | Gate | Actual evidence |
 | --- | --- |
 | Static checks | Exact command, version/environment, candidate, exit/output, status, limitations. Diff hygiene is not a suite. |
-| Test authoring | Criterion, test file/case, coverage and exclusions; distinct from execution. |
+| Test authoring | Distinct actual author identity, scoped test diff and provenance, criterion, test file/case, coverage and exclusions; distinct from production edits and execution. |
 | Automated execution | Command, version/environment, exact candidate, pass/fail/skip counts and reasons, failing case/output and DB safety proof when applicable. |
 | Exploratory browser QA | Running candidate, browser/environment, observed actions, states and outcome; don't claim an unused runner. |
 | Visual verification | Actual renders, viewport/states, endpoints and method, approved baseline/reference, comparisons and limitations. |
