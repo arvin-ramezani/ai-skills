@@ -62,6 +62,8 @@ Proposed review targets for the [runtime route](../../../skills/software-deliver
 | V06 | Mixed UI and security/data/backend contract change, unsafe preview, or mandatory repository CI → preserve applicable non-UI and safety gates, do not disable CI, obtain preview authority, use safe isolated alternative or block unsafe preview. |
 | V07 | Approved test author unavailable, or production author edits tests → enforce existing independent-author constraints; do not substitute same context. Material visual change reopens affected owner visual acceptance. Final acceptance and merge/deployment authorization remain separate. |
 
+| V08 | Narrow hover, CSS or transition correction routed Lightweight or otherwise non-material → provide a proportionate reviewable UI checkpoint, obtain explicit owner visual acceptance and then separate UI test/extended-verification scope approval before any UI test authoring or extended checks. No automatic heavyweight design review; no approval bypass due to low risk. Design-only documentation does not require a rendered preview. |
+
 ## Evaluation scenarios (later phases)
 
 For each scenario record pinned skill/policy revision, exact input prompt and task fixture, allowed route, actual worker identities/outputs, evidence, expected/observed transitions and verdict. Separate author static walkthrough from independent review or executed forward test. Record unsupported routes NOT RUN/BLOCKED. Prefer controlled non-production inputs and existing repository tools; no custom app required.
