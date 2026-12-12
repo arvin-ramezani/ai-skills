@@ -2,7 +2,7 @@
 name: software-delivery
 description: Coordinate an explicitly requested software delivery task through reviewed planning, bounded independent workers, exact-candidate verification, and owner acceptance. Use for orchestration under an adopted policy, not to turn a research, design, or review request into an implementation task.
 metadata:
-  version: "0.2.1"
+  version: "0.3.0"
 ---
 
 # Software Delivery
@@ -10,6 +10,8 @@ metadata:
 The coordinator owns delivery, not all worker roles. Start with [authority](references/authority.md) and [routing](references/routing.md). Identify the authorized outcome, governing policy and exact revision, repository baseline, applicable stage gates, and actual capability before assigning work. Discovery or loading is not adoption, task authorization, or permission to write or delegate.
 
 Use [workflow](references/workflow.md) to decide which stages are eligible. Ground handoffs in [role contracts](references/roles.md); save approvals, attempts, and evidence using [task state](references/state.md). Read [verification](references/verification.md) before approving a check plan or evaluating results, and [UI/UX](references/ui-ux.md) for material interface changes. Use [reporting](references/reporting.md) for notices, evidence presentation, and final delivery. Read only the adapter for your actual route: [Codex](adapters/codex.md), [Conductor](adapters/conductor.md), or [ChatGPT](adapters/chatgpt.md). Each applies the same policy with the tools and permissions actually exposed. When this exact package is explicitly adopted as governing, use its packaged references and selected adapter without a second orchestration policy; see [adoption](references/authority.md#adoption).
+
+**UI/UX delivery:** Follow the [visual-first route](references/ui-ux.md#visual-first-delivery-and-test-approval). Deliver a safe reviewable candidate before comprehensive UI testing; only after explicit owner visual acceptance request separate approval of the proposed UI test-writing and extended verification scope. This is not final acceptance or release authorization.
 
 **Mandatory author separation:** No agent/session may author or correct both production and automated test changes for the same delivery. Assign distinct actual contexts with separate write scopes; the coordinator checks authorship and actual diffs before integration, including on resume or correction. No-new-tests and delegation exclusions do not waive this boundary. Read [authoring boundaries](references/roles.md#production-and-test-authorship) before dispatch or writing.
 

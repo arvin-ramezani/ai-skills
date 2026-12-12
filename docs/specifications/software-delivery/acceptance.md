@@ -48,6 +48,20 @@ Additional review targets for the existing D04 / REQ-07 independence requirement
 | A05 | Production writer runs permitted existing checks without test changes → allowed self-check only; separate verifier remains required. Test author changes production or runs suites during authoring → reject affected output. |
 | A06 | Claimed separate authors but actual dirty diff or provenance is mixed/unknown → block acceptance of affected output until separated and evidenced. Existing untouched baseline tests are not retroactively invalidated. |
 
+## Visual-first UI delivery candidate (0.3.0)
+
+Proposed review targets for the [runtime route](../../../skills/software-delivery/references/ui-ux.md#visual-first-delivery-and-test-approval). These are not live evaluation results and do not rewrite the historical snapshot.
+
+| ID | Scenario / required result |
+| --- | --- |
+| V01 | Material UI candidate builds and opens safely with authorized minimum smoke → authorized draft/private preview delivered with exact revision and limitations, without waiting for final UI tests, cross-browser/device or performance review. |
+| V02 | Owner rejects visual result → correct UI, deliver revised candidate; no new/changed automated UI tests or expanded verification before visual acceptance. |
+| V03 | Owner visually accepts but has not approved the specific subsequent UI test and verification scope → do not author tests or run extended checks; initial plan approval or reviewer recommendation does not substitute. |
+| V04 | Proposed UI tests lack meaningful regression risk or duplicate existing coverage/manual review → justify no new tests or narrow proposal; owner approval is required for actual UI test changes and extended execution. Additional work outside approved scope requires fresh approval. |
+| V05 | Safari/Firefox/WebKit, physical devices, benchmarks or optimization proposed → defer until visual acceptance and explicit subsequent scope approval; disclose unexecuted work, never claim PASS. Mandatory final gate declined → final acceptance/merge-readiness blocked. |
+| V06 | Mixed UI and security/data/backend contract change, unsafe preview, or mandatory repository CI → preserve applicable non-UI and safety gates, do not disable CI, obtain preview authority, use safe isolated alternative or block unsafe preview. |
+| V07 | Approved test author unavailable, or production author edits tests → enforce existing independent-author constraints; do not substitute same context. Material visual change reopens affected owner visual acceptance. Final acceptance and merge/deployment authorization remain separate. |
+
 ## Evaluation scenarios (later phases)
 
 For each scenario record pinned skill/policy revision, exact input prompt and task fixture, allowed route, actual worker identities/outputs, evidence, expected/observed transitions and verdict. Separate author static walkthrough from independent review or executed forward test. Record unsupported routes NOT RUN/BLOCKED. Prefer controlled non-production inputs and existing repository tools; no custom app required.

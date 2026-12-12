@@ -1,5 +1,11 @@
 # Versions and compatibility
 
+## 0.3.0 — visual-first UI delivery candidate
+
+- Introduces an intermediate safe draft/private-preview checkpoint before comprehensive UI verification, followed by explicit exact-candidate owner visual acceptance and a separate owner approval of proposed UI test authorship and extended verification scope.
+- Avoids mandatory new UI tests by default and premature browser/device matrices, performance campaigns or optimization; retains mandatory final gates, independent authorship, review and separate release authority. Non-UI security, data and contract safeguards are unchanged.
+- Proposed minor policy version only; no release, activation, or migration of existing task pins.
+
 ## 0.2.1 — independent authorship enforcement candidate
 
 - Makes the existing production/test separation an explicit entry-point invariant and checks actual author identities, exclusive write scope and diff provenance before integration, including corrections and resumed goals. No-new-tests and delegation exclusions do not authorize mixed authorship.

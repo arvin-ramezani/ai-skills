@@ -16,6 +16,8 @@ For a material change to scope, design, contract, architecture, risk, or integra
 
 Human acceptance is an explicit decision on the exact candidate and disclosed limitations. It is not inferred from silence, test results, reviewer PASS, screenshots or permission on another task. See [sensitive action authorization](#sensitive-action-authorization) for actions beyond acceptance.
 
+For material UI/UX, record three separate decisions: exact-candidate owner visual acceptance, subsequent explicit approval of proposed UI test authoring and extended verification scope, and final owner acceptance. Approval of the implementation plan or visual candidate alone grants no extended testing authority. Follow the [visual-first route](ui-ux.md#visual-first-delivery-and-test-approval); preserve outstanding mandatory gates if approval is denied. Draft PR and private preview actions still require their own applicable authorization, not inferred permission to deploy or merge.
+
 ## Pull request authorization
 
 Open or update only a PR the owner explicitly requested for this task and the approved plan covers. Before acting, confirm the repository, exact PR if updating, source and target refs, candidate SHA, live target state, and effective permissions. Stay within the approved action and scope; stop and reconcile unexpected changes, with material changes subject to renewed approval. Authority to propose a change is not authority to merge, publish a release or change another PR.
