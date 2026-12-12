@@ -29,13 +29,13 @@ Use [sources.md](references/sources.md) for dated official evidence and refresh 
 
 ## Default software delivery
 
-Before assigning any role, apply plain English exclusions and [repository delivery rules](references/conventions.md#software-delivery). Run only the stages that apply and whose prerequisites are met. Mark an unmet mandatory gate Pending and keep its dependent stages blocked.
+Before assigning any role, apply plain English exclusions and [repository delivery rules](references/conventions.md#software-delivery). Run only the stages that apply and whose prerequisites are met. Mark an unmet mandatory gate Pending and keep its dependent stages blocked. Use the stage prerequisites and worker invalidation rules in [conventions.md](references/conventions.md#stage-prerequisites-and-worker-invalidation).
 
 1. If planning applies, spawn a planning agent and accept its plan and criteria before implementation starts.
 2. Spawn separate production code and test writing agents. Work in parallel when the contract is stable and edit ownership is separate.
 3. Spawn a verification agent to run authorized checks on the combined candidate. Diagnose failures before edits, route confirmed defects to the responsible writer, and have the verifier rerun affected checks after each fix.
 4. After required verification passes, spawn a read-only code reviewer, then a separate read-only security reviewer. Run both by default where allowed. Advance once an earlier gate passes or is explicitly omitted and policy allows proceeding. After a fix, reverify and send the updated candidate back to the original reviewer for that stage.
-5. Once delivery finishes or reaches a blocker, collect the final evidence and run the reporting step below.
+5. Collect worker evidence throughout execution. Start reporting only after the final reporting gate in conventions.md is satisfied. For a terminal blocker, confirm invalidated writers cannot still change the candidate, evidence, or report before dispatching or publishing the blocker report.
 
 Schedule agents within the available concurrency and retain their IDs for follow-ups. The main session owns coordination and integration. Workers report back to it without delegating further.
 
@@ -74,7 +74,7 @@ Route concrete feedback to the responsible worker and verify the updated candida
 
 Keep one coordinator responsible for integration and authoritative status. Treat memory as recall, not a transaction log or permissions source. Use explicit versioned handoffs for coordination.
 
-For an implementation task, produce one short visual report by default. The Command Center checks and assembles the evidence, assigns an authorized and available report agent using [the report instructions](references/reporting.md#report-instructions), and inspects the resulting artifact before returning its link. Assign only the report artifact to that agent. If the report agent is excluded or unavailable, or its output cannot be recovered, the Command Center writes the report. If file output is unavailable, include the same essentials and a compact text diagram in chat.
+For an implementation task, produce one short visual report by default after the final reporting gate. The Command Center checks and assembles evidence, assigns an authorized and available report agent using [the report instructions](references/reporting.md#report-instructions), and inspects the resulting draft before publishing the single accepted report. Each attempt writes to an isolated draft location. Only the Command Center publishes the accepted draft after confirming its candidate identity and that invalidated writers cannot change the draft or final destination. If the candidate changes, invalidate the draft, reopen affected gates, and apply the worker invalidation rule before replacement reporting. If a report agent is excluded or unavailable, or its output cannot be recovered, the Command Center writes the report after the same gate. If file output is unavailable, include the same essentials and a compact text diagram in chat.
 
 Honor an explicit request to omit the report itself. For scoped non-implementation work, follow the requested deliverable and use the report format when requested.
 

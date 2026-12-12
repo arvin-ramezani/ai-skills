@@ -34,9 +34,11 @@ Use separate top-level tasks only where explicitly requested and supported.
 Keep shared state in <existing convention or minimal chosen file>.
 Assign clear edit ownership or isolated worktrees for concurrent editors.
 For software delivery, finish planning before coding or test writing when planning applies.
-Run code and test work in parallel only when their contract is stable and edit ownership is separate. Sequence dependent work.
-Require applicable verification to pass on the combined candidate before code review. Start security review after code review passes or is explicitly omitted where policy permits. Apply any exclusion or restriction on security review.
-Diagnose verification failures before routing fixes. Reverify changes and follow up with the original reviewer for re-review. Report a blocker when the evidence no longer supports a new action.
+Apply the stage prerequisites in `conventions.md`. Run code and test work in parallel only when contracts are stable, approvals are satisfied, and edit ownership is isolated. Sequence dependent work.
+Accept each worker's deliverable against the current candidate before unlocking dependent stages. Require applicable verification to pass on the integrated candidate before code review. Start security review after code review passes or is explicitly omitted where policy permits. Apply any exclusion or restriction on security review.
+Diagnose verification failures before routing fixes. Reverify changes and follow up with the original reviewer for re-review. Invalidate affected evidence when the candidate changes.
+When a worker is invalidated, stop it and confirm termination, or verify its outputs are isolated from replacement and final artifacts, before replacement work starts. A stop request or separate path alone does not establish safety. Keep dependent stages blocked while writes remain possible.
+Collect worker evidence throughout the task. Start reporting only after all applicable gates, findings, corrections, reviews, and candidate writes are settled. Give each report attempt an isolated draft location. The Command Center alone publishes one accepted report after confirming candidate identity and that obsolete workers cannot overwrite it. Apply the same write-safety gate before reporting a terminal blocker. If safety cannot be confirmed, keep report generation pending and provide provisional status in chat.
 Do not infer approval for deployment, merging, publication, or other excluded actions.
 Use the bundled worker handoff and run the final report step.
 ```
