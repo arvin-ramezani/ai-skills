@@ -7,6 +7,8 @@
 - Distinct production/test author contexts (actual IDs when assigned), exclusive write scopes, prohibited counterpart changes, and independent verifier; unavailable-role disposition:
 - Authorized commands/environments and separate authoring/execution limits:
 - For every implemented UI change: proportionate minimal safe preview checks, exact draft/private preview authority and visual acceptance checkpoint; UI test authoring and extended verification remain pending a separate post-visual owner scope approval. Record mandatory final gates and any non-UI prerequisites. Do not treat proposed test scope as approval.
+- Risk-based verification: each criterion mapped to evidence, including alternative methods if no new tests; separate owner authorization for all new/changed automated tests and discretionary extended execution; visual tests only on specific owner request. Mandatory gaps block final readiness.
+- Web changes: route visibility/index intent, scoped mandatory semantic HTML, applicable technical/on-page SEO and accessibility criteria; evidence and justified exclusions:
 - Evidence and artifact delivery, rollback or safe recovery:
 
 | Criterion ID and source | Observable outcome / negative cases / states | Method, endpoints/units/ranges as applicable | Role and evidence |

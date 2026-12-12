@@ -3,7 +3,8 @@
 ## 0.3.0 — visual-first UI delivery candidate
 
 - Introduces a risk-proportionate intermediate safe draft/private-preview checkpoint for every implemented UI change, including narrow fixes, before comprehensive UI verification, followed by explicit exact-candidate owner visual acceptance and a separate owner approval of proposed UI test authorship and extended verification scope.
-- Avoids mandatory new UI tests by default and premature browser/device matrices, performance campaigns or optimization; retains mandatory final gates, independent authorship, review and separate release authority. Non-UI security, data and contract safeguards are unchanged.
+- Defaults to no automated visual tests unless specifically requested by the owner; requires separate authorization for any new/changed automated tests, and risk-based evidence for every applicable criterion across all project stages. Keeps mandatory security, data, legal and repository safeguards, independent authorship and release gates.
+- Requires scoped semantic HTML and risk-based technical/on-page SEO applicability for web changes, without automatic specialist audits or new tests.
 - Proposed minor policy version only; no release, activation, or migration of existing task pins.
 
 ## 0.2.1 — independent authorship enforcement candidate

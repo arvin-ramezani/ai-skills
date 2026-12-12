@@ -31,3 +31,5 @@ Return task, role and actual attempt identity, candidate or exact working diff, 
 | Task | IN PROGRESS, CHANGES REQUIRED, BLOCKED, AWAITING OWNER ACCEPTANCE, ACCEPTED (only actual acceptance of the exact candidate). Track active, queued and blocked scheduling separately where safe concurrency is unavailable. |
 
 A passed gate, accepted worker output and satisfied prerequisite are distinct. Log policy-permitted omission separately with acceptance impact; never turn deferrals or missing evidence into PASS. If candidate changes, mark stale evidence/attempts and reopen affected gates using [workflow](workflow.md#stage-eligibility).
+
+For every delivery retain risk classification, applicable criteria and verification methods, separate test-authoring and discretionary extended-execution decisions, and exact-candidate evidence/dispositions. For web work include intended indexing classification and scoped semantic HTML/SEO evidence. A pending/declined mandatory verification remains a blocked prerequisite.
