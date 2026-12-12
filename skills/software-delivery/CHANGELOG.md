@@ -1,5 +1,11 @@
 # Versions and compatibility
 
+## 0.2.1 — independent authorship enforcement candidate
+
+- Makes the existing production/test separation an explicit entry-point invariant and checks actual author identities, exclusive write scope and diff provenance before integration, including corrections and resumed goals. No-new-tests and delegation exclusions do not authorize mixed authorship.
+- Clarifies that existing permitted self-checks are not test authoring or independent verification. Missing independent test-author capability blocks that stage, rather than allowing self-authored tests.
+- This is a proposed patch revision, not a released or adopted version. Active tasks retain their governing pins until explicitly migrated; other skills and historical specification snapshots are unchanged.
+
 ## 0.2.0 — standalone governance candidate
 
 - Reconciles missing Conductor governance safeguards into this package, including separate workstream and worker ownership, qualified independent reviews, and required Markdown delivery. When explicitly adopted, its pinned entry, references, selected adapter and templates stand alone; no separate orchestration policy attachment is needed.
