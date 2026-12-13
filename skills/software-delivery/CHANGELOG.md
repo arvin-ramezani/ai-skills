@@ -4,6 +4,7 @@
 
 - Introduces a risk-proportionate intermediate safe draft/private-preview checkpoint for every implemented UI change, including narrow fixes, before comprehensive UI verification, followed by explicit exact-candidate owner visual acceptance and a separate owner approval of proposed UI test authorship and extended verification scope.
 - Defaults to no automated visual tests unless specifically requested by the owner; requires separate authorization for any new/changed automated tests, and risk-based evidence for every applicable criterion across all project stages. Keeps mandatory security, data, legal and repository safeguards, independent authorship and release gates.
+- Removes the test-author assignment prerequisite from no-new-test and pre-approval production routes; preserves independent verification and distinct author contexts for necessary authorized test changes.
 - Requires scoped semantic HTML and risk-based technical/on-page SEO applicability for web changes, without automatic specialist audits or new tests.
 - Proposed minor policy version only; no release, activation, or migration of existing task pins.
 

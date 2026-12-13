@@ -4,7 +4,7 @@
 - Authorities (exact references), baseline, dependency status and assumptions:
 - Route / material risks / decisions and blockers:
 - Sequence, checkpoints, worktree/file/resource ownership, role independence, prerequisites and stop conditions:
-- Distinct production/test author contexts (actual IDs when assigned), exclusive write scopes, prohibited counterpart changes, and independent verifier; unavailable-role disposition:
+- Production author and independent verifier (actual IDs when assigned), exclusive write scopes and prohibited counterpart changes; test-change disposition (not needed, pending/declined approval, or authorized and needed). Only for necessary authorized test changes, record a distinct test-author context and disjoint scope before test assignment; unavailable required-role disposition:
 - Authorized commands/environments and separate authoring/execution limits:
 - For every implemented UI change: proportionate minimal safe preview checks, exact draft/private preview authority and visual acceptance checkpoint; UI test authoring and extended verification remain pending a separate post-visual owner scope approval. Record mandatory final gates and any non-UI prerequisites. Do not treat proposed test scope as approval.
 - Risk-based verification: each criterion mapped to evidence, including alternative methods if no new tests; separate owner authorization for all new/changed automated tests and discretionary extended execution; visual tests only on specific owner request. Mandatory gaps block final readiness.
