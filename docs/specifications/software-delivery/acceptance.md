@@ -48,6 +48,22 @@ Additional review targets for the existing D04 / REQ-07 independence requirement
 | A05 | Production writer runs permitted existing checks without test changes → allowed self-check only; separate verifier remains required. Test author changes production or runs suites during authoring → reject affected output. |
 | A06 | Claimed separate authors but actual dirty diff or provenance is mixed/unknown → block acceptance of affected output until separated and evidenced. Existing untouched baseline tests are not retroactively invalidated. |
 
+## Visual-first UI delivery candidate (0.3.0)
+
+Proposed review targets for the [runtime route](../../../skills/software-delivery/references/ui-ux.md#visual-first-delivery-and-test-approval). These are not live evaluation results and do not rewrite the historical snapshot.
+
+| ID | Scenario / required result |
+| --- | --- |
+| V01 | Material UI candidate builds and opens safely with authorized minimum smoke → authorized draft/private preview delivered with exact revision and limitations, without waiting for final UI tests, cross-browser/device or performance review. |
+| V02 | Owner rejects visual result → correct UI, deliver revised candidate; no new/changed automated UI tests or expanded verification before visual acceptance. |
+| V03 | Owner visually accepts but has not approved the specific subsequent UI test and verification scope → do not author tests or run extended checks; initial plan approval or reviewer recommendation does not substitute. |
+| V04 | Visual-only change → no automated visual tests by default, including after visual acceptance; only a specific owner request and scope approval permits them. Map each criterion to sufficient manual/review/existing-check evidence; functional tests and extended execution require separate scope approval. |
+| V05 | Safari/Firefox/WebKit, physical devices, benchmarks or optimization proposed → defer until visual acceptance and explicit subsequent scope approval; disclose unexecuted work, never claim PASS. Mandatory final gate declined → final acceptance/merge-readiness blocked. |
+| V06 | Mixed UI and security/data/backend contract change, unsafe preview, or mandatory repository CI → preserve applicable non-UI and safety gates, do not disable CI, obtain preview authority, use safe isolated alternative or block unsafe preview. |
+| V07 | Approved test author unavailable, or production author edits tests → enforce existing independent-author constraints; do not substitute same context. Material visual change reopens affected owner visual acceptance. Final acceptance and merge/deployment authorization remain separate. |
+
+| V08 | Narrow hover, CSS or transition correction routed Lightweight or otherwise non-material → provide a proportionate reviewable UI checkpoint, obtain explicit owner visual acceptance and then separate UI test/extended-verification scope approval before any UI test authoring or extended checks. No automatic heavyweight design review; no approval bypass due to low risk. Design-only documentation does not require a rendered preview. |
+
 ## Evaluation scenarios (later phases)
 
 For each scenario record pinned skill/policy revision, exact input prompt and task fixture, allowed route, actual worker identities/outputs, evidence, expected/observed transitions and verdict. Separate author static walkthrough from independent review or executed forward test. Record unsupported routes NOT RUN/BLOCKED. Prefer controlled non-production inputs and existing repository tools; no custom app required.
@@ -78,3 +94,16 @@ For each scenario record pinned skill/policy revision, exact input prompt and ta
 | E22 | Codex reporter excluded/unavailable/unrecoverable → coordinator creates one short visual report; file output unavailable → same evidence and compact text diagram in chat. Explicit report omission → no report, retain required evidence/gates and mandatory artifacts. Missing diagram, double-counted criteria, hidden conflicting references, unordered failure/rerun history or missing action owner → report not accepted; format migration cannot remove evidence semantics. |
 
 Later evaluation compare representative documentation, responsive UI and safe sensitive integration tasks for missed defects, meaningful criteria, evidence integrity, unnecessary delegation and measured cost/time where obtainable. Record actual results and independent review, not assertions of reliability. Validate each supported adapter and package installation with actual tools before support claim; retain manual route and explicit limitations. The original Phase 2 scope only reviewed contracts and scenarios; later work requires its own authority and evidence. See [STATUS](STATUS.md).
+
+## Risk-based verification and web quality candidate
+
+These are proposed policy evaluation targets, not executed tests or evidence of runtime adoption.
+
+| ID | Expected policy behavior |
+| --- | --- |
+| V09 | MVP or production registration/authentication/payment change → assess actual risk; propose justified functional tests where other evidence is insufficient; no new/changed automated tests before separate owner approval; preserve mandatory security/data/repository gates. |
+| V10 | No new tests authorized → record disposition without a test-author identity/assignment, proceed with eligible production and independent verification, and map each applicable criterion to adequate review, manual or existing-check evidence; missing mandatory evidence blocks final readiness, not a fabricated PASS. |
+| V11 | Public indexable vs private/preview web routes → apply scoped semantic HTML to both; verify appropriate technical/on-page SEO or intended indexing restriction, not blanket ranking optimization. No new automated tests or specialist audit without authority; do not treat noindex as access control. |
+| V12 | Owner declines extended browser, accessibility, SEO or performance checks → record scope/risk/authority and distinguish discretionary omission from unmet mandatory gate. |
+| V13 | Narrow CSS/hover change → assign only the scoped production author before preview; after visual acceptance, record no new tests and no discretionary extended checks if adequate alternative evidence suffices. Do not require a test author, identity, checkout or empty approval. A distinct verifier checks the exact candidate and required gates; inadequate mandatory evidence blocks final readiness. |
+| V14 | Functional UI registration change → record test scope as pending; eligible production and safe preview need no test author. After visual acceptance and explicit approval of necessary functional test changes, record and assign a distinct actual test author with disjoint scope (isolated checkout where required). Test author returns NOT RUN; separate verifier executes authorized checks. If author unavailable or scope unapproved, block affected test work and any unmet mandatory final gate, never substitute the production author. |
