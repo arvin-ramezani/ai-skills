@@ -2,7 +2,7 @@
 name: software-delivery
 description: Coordinate an explicitly requested software delivery task through reviewed planning, bounded independent workers, exact-candidate verification, and owner acceptance. Use for orchestration under an adopted policy, not to turn a research, design, or review request into an implementation task.
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 # Software Delivery
@@ -11,7 +11,9 @@ The coordinator owns delivery, not all worker roles. Start with [authority](refe
 
 Use [workflow](references/workflow.md) to decide which stages are eligible. Ground handoffs in [role contracts](references/roles.md); save approvals, attempts, and evidence using [task state](references/state.md). Read [verification](references/verification.md) before approving a check plan or evaluating results, and [UI/UX](references/ui-ux.md) for material interface changes. Use [reporting](references/reporting.md) for notices, evidence presentation, and final delivery. Read only the adapter for your actual route: [Codex](adapters/codex.md), [Conductor](adapters/conductor.md), or [ChatGPT](adapters/chatgpt.md). Each applies the same policy with the tools and permissions actually exposed. When this exact package is explicitly adopted as governing, use its packaged references and selected adapter without a second orchestration policy; see [adoption](references/authority.md#adoption).
 
-**UI/UX delivery (including narrow UI changes):** Follow the [visual-first route](references/ui-ux.md#visual-first-delivery-and-test-approval). Deliver a safe reviewable candidate before comprehensive UI testing; only after explicit owner visual acceptance request separate approval of any proposed UI test-writing or extended verification scope; record a justified disposition if neither is needed. This is not final acceptance or release authorization.
+**Stage-bound orchestration:** Dispatch only necessary eligible roles under [workflow](references/workflow.md). An approved unchanged plan is closed; do not dispatch implementation code/security reviews on plans. Reuse qualified independent workers and unaffected evidence. Run independent tasks and eligible workers concurrently only with proven isolation and actual host support. Conductor uses its native route when authorized; no external orchestration engine, Codex or Work is required for that route.
+
+**UI/UX delivery (including narrow UI changes):** Default to [desktop-first visual delivery](references/ui-ux.md#visual-first-delivery-and-test-approval). Implement and independently assess every UI change within the authorized initial viewport scope (desktop by default; mobile-only or another scope when explicitly authorized), correct findings and obtain owner visual acceptance before deciding any additional viewport scope. Use minimum static and direct browser evidence, not automated tests for visual-only delivery. Separate approval is required for any later test or extended verification scope. Preserve mandatory safeguards and disclose deferred dimensions; visual acceptance is not final acceptance or release authorization.
 
 **Verification for every delivery:** Map applicable criteria to evidence and use proportionate methods; no new automated tests without separate explicit owner authorization. Visual-only tests are not routine and require a specific owner request. Apply [risk-based verification](references/verification.md#risk-based-verification-and-test-authorization) and [web quality/SEO applicability](references/ui-ux.md#web-implementation-quality-and-seo-applicability) where relevant. Mandatory checks and scoped semantic HTML are not waived by omitting automated tests.
 
