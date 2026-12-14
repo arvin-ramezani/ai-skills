@@ -3,10 +3,10 @@
 - Outcome and authorized scope / exclusions:
 - Authorities (exact references), baseline, dependency status and assumptions:
 - Route / material risks / decisions and blockers:
-- Sequence, checkpoints, worktree/file/resource ownership, role independence, prerequisites and stop conditions:
+- Minimal eligible roles, sequence, parallel independent work, checkpoints, worktree/file/resource ownership, role independence, prerequisites, gate invalidation and stop conditions:
 - Production author and independent verifier (actual IDs when assigned), exclusive write scopes and prohibited counterpart changes; test-change disposition (not needed, pending/declined approval, or authorized and needed). Only for necessary authorized test changes, record a distinct test-author context and disjoint scope before test assignment; unavailable required-role disposition:
 - Authorized commands/environments and separate authoring/execution limits:
-- For every implemented UI change: proportionate minimal safe preview checks, exact draft/private preview authority and visual acceptance checkpoint; Any necessary UI test authoring or proposed extended verification remains pending a separate post-visual owner scope approval; record a justified no-work disposition if neither is needed. Record mandatory final gates and any non-UI prerequisites. Do not treat proposed test scope as approval.
+- For every implemented UI change: desktop-first scope by default, proportionate minimum safe preview checks and independent rendered assessment, exact draft/private preview authority and visual acceptance checkpoint. Mobile/responsive scope decided only after desktop visual acceptance (unless an explicitly authorized alternative viewport-first route applies). No automated visual tests for visual-only delivery; any necessary later UI test or extended verification remains pending separate post-visual scope approval. Record mandatory final gates/non-UI prerequisites, deferred dimensions and justified no-work dispositions.
 - Risk-based verification: each criterion mapped to evidence, including alternative methods if no new tests; separate owner authorization for all new/changed automated tests and discretionary extended execution; visual tests only on specific owner request. Mandatory gaps block final readiness.
 - Web changes: route visibility/index intent, scoped mandatory semantic HTML, applicable technical/on-page SEO and accessibility criteria; evidence and justified exclusions:
 - Evidence and artifact delivery, rollback or safe recovery:
