@@ -2,8 +2,8 @@
 
 ## 0.4.0 — desktop-first and stage-bound orchestration candidate
 
-- Closes approved unchanged plan gates, prohibits implementation code/security review during planning, and makes specialist selection, duplicate dispatch prevention, correction routing and evidence reuse explicit. Allows independent static code inspection during verification only with frozen inputs and no premature verdict or mandatory-order bypass.
-- Defaults visual-only delivery to desktop implementation, minimum static/browser verification and independent rendered UI/UX correction before owner visual acceptance; mobile/responsive scope is decided separately afterward. No routine automated visual tests or test phase; preserve mandatory safeguards and assess overall authorized experience.
+- Closes approved unchanged plan gates, prohibits implementation code/security review during planning, and makes specialist selection, duplicate dispatch prevention, correction routing and evidence reuse explicit. Allows provisional independent static code inspection during verification only with frozen inputs; final PASS and dependent reviews require satisfied applicable prerequisites, without mandatory-order bypass.
+- Defaults visual-only delivery to desktop implementation (or explicitly authorized alternative initial viewport scope), minimum static/browser verification and proportionate independent rendered UI/UX assessment for every change. Verify preview access/revision, correct findings or owner rejection and obtain initial visual acceptance before deciding additional viewport scope. No routine automated visual tests or test phase; preserve mandatory safeguards and assess overall authorized experience.
 - Supports task-level and worker-level concurrency through actual native Conductor capabilities with isolation, independent gates and conflict serialization. No external orchestration infrastructure or mandatory alternative apps; existing optional adapters and prior pins remain intact.
 - Proposed minor version for behavior changes; not released, activated or migrated. Exact-candidate review and native runtime evaluation remain separate.
 
