@@ -24,4 +24,4 @@ Separate [sensitive action authorizations](../references/authority.md#sensitive-
 | Role / actual session / host | Attempt / candidate | Exclusive author scope / paths and exclusions | Status / last cursor | Accepted output, authorship/diff evidence, invalidation, containment, next owner |
 | --- | --- | --- | --- | --- |
 
-Evidence manifest (or link): criterion/gate, source type, candidate, actor/attempt, UTC, command/environment, observed result/counts, raw reference, limits and staleness.
+Evidence manifest (or link): criterion/gate, source type, candidate, actor/attempt, UTC, command/environment, observed result/counts, raw reference, limits and staleness. For applicable [technical documentation evidence](../references/technical-documentation.md#evidence), link target/version proof, requested/served source version, source references, supported decisions, fallback/gaps and worker inspection conclusions.
