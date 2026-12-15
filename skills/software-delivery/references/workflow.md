@@ -6,6 +6,8 @@ Only the coordinator dispatches, accepts outputs and integrates. Honor [coordina
 
 A dependent stage starts only after **all** applicable prerequisites are met for the relevant plan/candidate: accepted deliverable, APPROVED plan review, explicit required owner approval, or sufficient evidence for gate PASS, as applicable. N/A with rationale or NOT RUN with authorized omission/deferral qualifies only if policy permits proceeding without that prerequisite, with authority, scope, residual risk and acceptance impact logged. Neither is PASS. Pending/running, FAIL, BLOCKED, CHANGES REQUIRED, missing/stale/insufficient or conflicting evidence do not unlock required gates. Do not dispatch downstream workers just to wait. Authorized diagnosis, correction, recovery and terminal-blocker reporting can address blocked states without satisfying downstream gates.
 
+For applicable technical decisions, authoring, corrections and independent verdicts, satisfy the [version-aware documentation requirement](technical-documentation.md) within the existing stage. Include relevant shared evidence in handoffs; unresolved material version/API gaps block only dependent work. No new standalone documentation gate or mandatory researcher.
+
 ### Dispatch and gate closure
 
 - Select the minimum necessary roles for the current authorized stage. One qualified independent context may cover compatible roles with distinct verdicts where policy allows; no role-name quota or automatic specialist chain.

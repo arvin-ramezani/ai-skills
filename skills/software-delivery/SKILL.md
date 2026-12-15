@@ -2,7 +2,7 @@
 name: software-delivery
 description: Coordinate an explicitly requested software delivery task through reviewed planning, bounded independent workers, exact-candidate verification, and owner acceptance. Use for orchestration under an adopted policy, not to turn a research, design, or review request into an implementation task.
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Software Delivery
@@ -10,6 +10,8 @@ metadata:
 The coordinator owns delivery, not all worker roles. Start with [authority](references/authority.md) and [routing](references/routing.md). Identify the authorized outcome, governing policy and exact revision, repository baseline, applicable stage gates, and actual capability before assigning work. Discovery or loading is not adoption, task authorization, or permission to write or delegate.
 
 Use [workflow](references/workflow.md) to decide which stages are eligible. Ground handoffs in [role contracts](references/roles.md); save approvals, attempts, and evidence using [task state](references/state.md). Read [verification](references/verification.md) before approving a check plan or evaluating results, and [UI/UX](references/ui-ux.md) for material interface changes. Use [reporting](references/reporting.md) for notices, evidence presentation, and final delivery. Read only the adapter for your actual route: [Codex](adapters/codex.md), [Conductor](adapters/conductor.md), or [ChatGPT](adapters/chatgpt.md). Each applies the same policy with the tools and permissions actually exposed. When this exact package is explicitly adopted as governing, use its packaged references and selected adapter without a second orchestration policy; see [adoption](references/authority.md#adoption).
+
+**Version-aware documentation:** Apply [technical documentation retrieval](references/technical-documentation.md) before applicable planning, authoring, correction and independent verdicts. Prefer Context7 when available; verify the installed/resolved target and served documentation version, fall back to official matching sources, reuse evidenced sources without replacing independent judgment, and record gaps. No implied tool access or extra agent stage.
 
 **Stage-bound orchestration:** Dispatch only necessary eligible roles under [workflow](references/workflow.md). An approved unchanged plan is closed; do not dispatch implementation code/security reviews on plans. Reuse qualified independent workers and unaffected evidence. Run independent tasks and eligible workers concurrently only with proven isolation and actual host support. Conductor uses its native route when authorized; no external orchestration engine, Codex or Work is required for that route.
 

@@ -20,6 +20,7 @@
 | --- | --- | --- |
 | <separate required gate> | | |
 
+- Material technical documentation sources (shared evidence references), version applicability, independent inspection and unresolved gaps where relevant; distinguish from executed checks:
 - Failed attempts, corrections and reruns in order:
 - Unresolved findings, evidence conflicts (both references), limitations and required visual evidence:
 - Pending action(s), owner, and manual acceptance steps:

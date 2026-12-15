@@ -2,6 +2,8 @@
 
 Use only needed roles. Before assignment give the task ID, pinned source/policy, baseline or candidate, scope/exclusions, outcome and criterion IDs, prerequisites, allowed actions/paths and environments, verification limits, expected evidence and stop condition. Register only real attempts. Return a [structured handoff](state.md#worker-handoff). Role prompts don't grant permissions or create a sandbox.
 
+Every applicable planner, author (including authorized test author), verifier, diagnostician and independent reviewer must inspect relevant version-matched documentation before dependent decisions, changes or verdicts, following [technical documentation retrieval](technical-documentation.md). Coordinator supplies shared source evidence and version facts; each worker checks applicability and records its own conclusions, retrieving missing or disputed sources as needed. This is not a new role or authority to bypass independence.
+
 | Role | When, permissions, and accepted output |
 | --- | --- |
 | Coordinator | Always. Intake, route, register and manage workers, inspect and integrate accepted scope, record approvals and state, perform authorized PR actions and publish accepted report. For Conductor, never the production author, test author, independent verifier or independent gate reviewer. For other routes, any otherwise authorized non-independent work follows [delegation exclusions](routing.md); no substitute for mandatory independence. |

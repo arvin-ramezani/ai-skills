@@ -1,6 +1,6 @@
 # Install, retrieve or invoke Software Delivery
 
-This guide is for the source checkout. The neutral ZIP excludes this file. Keep its complete contents together; the workflow itself needs no Python, Node.js, plugin, service, or new executable.
+This guide is for the source checkout. The neutral ZIP excludes this file. Keep its complete contents together; the workflow itself needs no Python, Node.js, plugin, service, or new executable. Installing or retrieving the skill does not install Context7 or grant a worker access. For applicable technical work, use the [documentation policy](references/technical-documentation.md) with actually available, authorized retrieval or official version-matched sources.
 
 ## Choose and record the pin
 

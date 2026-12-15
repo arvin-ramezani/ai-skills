@@ -2,6 +2,7 @@
 
 - Outcome and authorized scope / exclusions:
 - Authorities (exact references), baseline, dependency status and assumptions:
+- Applicable technical documentation: target version evidence, material API/pattern source references, applicability/fallback and unresolved gaps (or justified N/A); link shared evidence under [documentation policy](../references/technical-documentation.md):
 - Route / material risks / decisions and blockers:
 - Minimal eligible roles, sequence, parallel independent work, checkpoints, worktree/file/resource ownership, role independence, prerequisites, gate invalidation and stop conditions:
 - Production author and independent verifier (actual IDs when assigned), exclusive write scopes and prohibited counterpart changes; test-change disposition (not needed, pending/declined approval, or authorized and needed). Only for necessary authorized test changes, record a distinct test-author context and disjoint scope before test assignment; unavailable required-role disposition:
