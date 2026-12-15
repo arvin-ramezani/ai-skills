@@ -1,5 +1,11 @@
 # Versions and compatibility
 
+## 0.5.0 — version-aware documentation candidate
+
+- Requires focused technical documentation retrieval and inspection before applicable planning, authoring, corrections and independent verdicts. Prefer Context7 when actually available, confirm target and served versions, and fall back to official version-matched evidence when necessary.
+- Reuse shared documentation references within existing task evidence and require independent source inspection and applicability conclusions. Unresolved material gaps block affected work; documentation is not execution evidence. No new role, test phase, external dependency or route change.
+- Proposed minor policy version; existing gates, author separation, native orchestration and active task pins remain unchanged. Review, runtime evaluation and explicit adoption remain separate.
+
 ## 0.4.0 — desktop-first and stage-bound orchestration candidate
 
 - Closes approved unchanged plan gates, prohibits implementation code/security review during planning, and makes specialist selection, duplicate dispatch prevention, correction routing and evidence reuse explicit. Allows provisional independent static code inspection during verification only with frozen inputs; final PASS and dependent reviews require satisfied applicable prerequisites, without mandatory-order bypass.
