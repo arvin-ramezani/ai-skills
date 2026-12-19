@@ -25,3 +25,11 @@ Separate [sensitive action authorizations](../references/authority.md#sensitive-
 | --- | --- | --- | --- | --- |
 
 Evidence manifest (or link): criterion/gate, source type, candidate, actor/attempt, UTC, command/environment, observed result/counts, raw reference, limits and staleness. For applicable [technical documentation evidence](../references/technical-documentation.md#evidence), link target/version proof, requested/served source version, source references, supported decisions, fallback/gaps and worker inspection conclusions.
+
+## Dispatch and gate evidence
+
+| Stage / gate | Actual context / attempt | Prior roles | Baseline / candidate | Allowed scope | Output / evidence | Status / verdict |
+| --- | --- | --- | --- | --- | --- | --- |
+| <plan / author / verifier / code / security / report> | | | | | | Pending |
+
+Record each required gate separately. Plan approval cannot populate implementation review or verification. Record unknown identity or missing evidence and block the affected gate.

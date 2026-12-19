@@ -1,5 +1,15 @@
 # Versions and compatibility
 
+## 0.6.1 — dispatch, planning and review evidence candidate
+
+- Honor authorized planning exceptions in dispatch and allow bounded correction planning without repeat owner approval.
+
+- Separate planning contexts from production authors, require explicit implementation worker dispatch and independent code/security verdicts, and record actual candidate-bound evidence before closing gates.
+- Keep approved plans closed for routine implementation-review corrections. Route findings to authors and affected re-verification; request fresh owner approval only for material changes.
+- Add requirement-level readiness challenges for races, failures and acceptance evidence; record progress and decisions in living plans and define a shallow-plan regression evaluation.
+- Require a complete task-specific plan artifact, source-grounded implementation map and acceptance matrix. Independently review the exact artifact and present it in full before owner approval; block summaries or inaccessible plans.
+- Preserve prior pins and approvals. No automatic migration or activation.
+
 ## 0.6.0 — coordinator-only and implementation-ready planning candidate
 
 - Clarifies native production-worker eligibility on the authorized platform and requires a separate worker for final report drafting. The coordinator validates and publishes reports, and blocks unavailable reporting rather than authoring it.

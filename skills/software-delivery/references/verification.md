@@ -26,6 +26,12 @@ Mandatory whenever integration or E2E touches a persistent application store, re
 4. Choose the simplest safe engine-specific strategy: rollback only if all operations stay within the controllable transaction/session; guarded reset/reseed, fresh disposable store or verified per-test partition otherwise. Exercise E2E through the real app and control persistent state outside the browser. Browser/process isolation alone is insufficient. Give parallel mutators isolated data or serialize them; do not share mutable records. If investigating leaks, retest individually and in varied order when authorized.
 5. Record test target and positive test-only proof (no secrets), production-equivalent configuration/initialization, reset/seed strategy and frequency, mutating parallelism and isolation or serialization, and remaining shared-state/cleanup risk. A green command without controlled start state and complete safety evidence does not pass. Block unsafe execution and leave any insufficient result unverified/blocked until evidence or a safe rerun exists.
 
+## Implementation review evidence
+
+A final implementation review PASS requires an actual qualified reviewer independent of the authors, explicitly assigned the implementation scope after an eligible candidate exists. Record the reviewer context/attempt, exact commit or verified working tree, inspected diff and source, applicable contracts, findings, limitations and verdict. Code and security each need their own scoped verdict and, when both are required, distinct reviewer contexts. A plan approval, a writer's self-review, a static-check success or a statement in a PR description is insufficient. A qualified reviewer may inspect code without executing checks; report execution separately.
+
+The independent verifier records actual commands, environment, exit codes and output for authorized checks on the same candidate. The writer may run permitted self-checks, labeled as such. If review or verification was never dispatched, returned no usable evidence, or its independence cannot be established, record NOT RUN or BLOCKED and withhold final PASS. Deferred behavioral tests remain NOT RUN and do not waive mandatory source reviews or authorized verification.
+
 ## Evidence by gate
 
 | Gate | Actual evidence |
