@@ -2,7 +2,7 @@
 name: software-delivery
 description: Coordinate an explicitly requested software delivery task through reviewed planning, bounded independent workers, exact-candidate verification, and owner acceptance. Use for orchestration under an adopted policy, not to turn a research, design, or review request into an implementation task.
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 
 # Software Delivery
@@ -18,6 +18,8 @@ Use [workflow](references/workflow.md) to decide which stages are eligible. Appl
 **UI/UX delivery (including narrow UI changes):** Default to [desktop-first visual delivery](references/ui-ux.md#visual-first-delivery-and-test-approval). Implement and independently assess every UI change within the authorized initial viewport scope (desktop by default; mobile-only or another scope when explicitly authorized), correct findings and obtain owner visual acceptance before deciding any additional viewport scope. Use minimum static and direct browser evidence, not automated tests for visual-only delivery. Separate approval is required for any later test or extended verification scope. Preserve mandatory safeguards and disclose deferred dimensions; visual acceptance is not final acceptance or release authorization.
 
 **Verification for every delivery:** Map applicable criteria to evidence and use proportionate methods; no new automated tests without separate explicit owner authorization. Visual-only tests are not routine and require a specific owner request. Apply [risk-based verification](references/verification.md#risk-based-verification-and-test-authorization) and [web quality/SEO applicability](references/ui-ux.md#web-implementation-quality-and-seo-applicability) where relevant. Mandatory checks and scoped semantic HTML are not waived by omitting automated tests.
+
+**Dispatch and gate enforcement:** Before production work, dispatch an actual production worker distinct from the planner, plan reviewer and coordinator. Planning workers stop at the reviewed plan; they never implement or run implementation checks. After integration, dispatch the required verifier and implementation reviewers against the actual candidate. A plan verdict or author-reported PASS cannot satisfy these gates. Follow the [dispatch protocol](references/workflow.md#worker-dispatch-protocol) and [review evidence](references/verification.md#implementation-review-evidence).
 
 **Mandatory author separation:** No agent/session may author or correct both production and automated test changes for the same delivery. Assign a distinct actual test-author context with a separate write scope only when necessary test changes are explicitly authorized; no test author is required otherwise. The coordinator checks authorship and actual diffs before integration, including on resume or correction. No-new-tests and delegation exclusions do not waive this boundary. Read [authoring boundaries](references/roles.md#production-and-test-authorship) before dispatch or writing.
 
