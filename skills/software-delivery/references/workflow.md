@@ -19,7 +19,7 @@ For applicable technical decisions, authoring, corrections and independent verdi
 ### Dispatch and gate closure
 
 - Select the minimum necessary roles for the current authorized stage. One qualified independent context may cover compatible roles with distinct verdicts where policy allows; no role-name quota or automatic specialist chain.
-- Before each dispatch, look up task, gate, scope, exact plan/candidate and existing attempts. Reuse an active eligible attempt; do not dispatch an accepted unchanged gate again. An APPROVED plan is closed until a material change or newly discovered material invalidating evidence; owner approval is separate. CHANGES REQUIRED returns only the affected plan to its planner and original reviewer; BLOCKED waits for its actual prerequisite. Ordinary in-scope implementation fixes never reopen planning.
+- Before each dispatch, look up task, gate, scope, exact plan/candidate and existing attempts. Reuse an active eligible attempt; do not dispatch an accepted unchanged gate again. An APPROVED plan is closed until a material change or newly discovered material invalidating evidence; owner approval is separate. CHANGES REQUIRED returns only the affected plan to its planner and original reviewer; BLOCKED waits for its actual prerequisite. Ordinary in-scope implementation fixes never reopen planning or require owner plan reapproval. A code/security CHANGES REQUIRED result returns to the responsible production author, followed by affected verification and implementation re-review. Do not dispatch the planner or plan reviewer merely because implementation review failed.
 - During planning, assess architecture, security risks, design intent, negative cases and verification strategy within plan review. Implementation code and security reviews are not eligible against a plan; risk-based specialist consultation may inform the planner/reviewer without creating an implementation verdict or extra approval gate. Any explicit repository-mandated design/security plan gate remains binding.
 - Use dependency-aware scheduling, not a fixed sequence of all possible workers. Concurrent independent tasks and workers are allowed only after scope, permission, resource and isolation checks. Dispatch no dependent worker before its gate becomes eligible.
 
@@ -61,3 +61,16 @@ Resume from pinned state, check live refs, actual attempt status, author identit
 ## Living plan updates
 
 Record checkpoint progress and evidence in the authorized task artifact. Keep decisions, discoveries and outcomes current without altering the approved scope. If new evidence changes material behavior, contracts, risk or integration strategy, preserve the approved version and return the revised plan for independent review and required owner approval before dependent work. Routine progress does not reopen an unchanged plan.
+
+## Review correction routing
+
+Classify each finding against the approved plan and requirements before routing it.
+
+| Finding | Route | Owner plan approval |
+| --- | --- | --- |
+| Code diverges from approved behavior, missing edge case within the contract, or fix to an existing implementation defect | Production worker corrects; verifier reruns affected authorized checks; original qualified reviewers re-review the new candidate | Reuse existing approval |
+| Valid test defect requiring changed tests | Distinct test author only with explicit test-change authorization; otherwise record the gap and block the affected gate | No new plan approval solely for the test correction |
+| Proposed fix changes approved scope, material contract, architecture, security risk or integration strategy | Planner revises affected plan, independent plan reviewer checks the delta, owner approves the material change before dependent work | Fresh approval of the material change |
+| Unclear whether the contract permits the fix | Inspect authoritative sources and diagnose; escalate only unresolved material decisions | Do not request approval until the material change is established |
+
+Record the original plan approval reference and finding-to-fix evidence. Preserve unaffected gates with justified provenance. Never treat a review verdict alone as proof that the approved plan changed.
