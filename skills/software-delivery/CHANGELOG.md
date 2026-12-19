@@ -1,5 +1,11 @@
 # Versions and compatibility
 
+## 0.6.0 — coordinator-only and implementation-ready planning candidate
+
+- Enforces coordinator-only delivery across supported routes, including dedicated planning and production workers and worker-owned corrections. Explicit bounded invocation permits necessary native delegation within actual permissions; missing capability blocks affected stages or requires a permitted authorized genuine handoff.
+- Adds risk-proportionate repository investigation, a self-contained implementation plan contract and independent readiness review. Preserves existing approval, test authorization, UI/UX, verification and independence safeguards.
+- Proposed policy amendment; prior pins remain unchanged. Independent review, package checks, native runtime evaluation and explicit adoption remain separate.
+
 ## 0.5.0 — version-aware documentation candidate
 
 - Requires focused technical documentation retrieval and inspection before applicable planning, authoring, corrections and independent verdicts. Prefer Context7 when actually available, confirm target and served versions, and fall back to official version-matched evidence when necessary.
