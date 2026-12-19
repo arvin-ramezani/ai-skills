@@ -19,7 +19,7 @@ For every implemented UI change, keep the intermediate candidate/preview and ver
 
 ## Dispatch and gate evidence
 
-For each assignment record task ID, actual context/attempt identity (or concrete separation evidence), role history, baseline or candidate, permitted actions and write scope, dispatch and completion status, and artifact/evidence references. For each gate record its required role, prerequisite evidence, assigned attempt, exact reviewed candidate, verdict and rationale, and whether the coordinator inspected the actual output. Keep plan, code, security and verification results separate. Missing identity, missing output, stale revision or unverified independence leaves the affected gate pending or BLOCKED. A plan verdict never populates an implementation gate.
+For each assignment record task ID, actual context/attempt identity (or concrete separation evidence), role history, baseline or candidate, permitted actions and write scope, dispatch and completion status, and artifact/evidence references. For each gate record its required role, prerequisite evidence, assigned attempt, exact reviewed candidate or plan artifact/version, verdict and rationale, and whether the coordinator inspected the actual output. Record the full plan's accessible location and owner delivery reference separately from the review verdict and owner approval. Keep plan, code, security and verification results separate. Missing identity, missing output, stale revision or unverified independence leaves the affected gate pending or BLOCKED. A plan verdict never populates an implementation gate.
 
 ## Worker handoff
 
