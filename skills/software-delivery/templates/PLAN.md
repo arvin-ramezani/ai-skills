@@ -29,7 +29,7 @@ Record relevant existing tests, architecture patterns and version-matched docume
 - Rollout and rollback constraints:
 - Open material decisions and owner needed to resolve them:
 
-Describe applicable contracts precisely enough that a fresh implementation worker need not invent product, security or architecture decisions. Use a state/decision table where outcomes differ.
+Describe applicable contracts precisely enough that a fresh implementation worker need not invent product, security or architecture decisions. For concurrent operations name competing actions, shared state, lock/serialization order and outcome for each relevant ordering. For partial failure describe durable state and safe recovery. Use a state/decision table where outcomes differ.
 
 ## 4. Implementation map
 
@@ -39,7 +39,7 @@ Describe applicable contracts precisely enough that a fresh implementation worke
 
 ## 5. Ordered implementation checkpoints
 
-For each checkpoint record its dependencies, coherent end-to-end change, affected paths, constraints, completion criteria and permitted checks. State what can safely be decided during implementation and what requires escalation.
+For each checkpoint explain its outcome and why it matters, dependencies, coherent end-to-end change, affected paths and symbols, constraints, completion criteria and permitted checks. Give the working directory, exact command or inspection, expected observable result and failure action. State what can safely be decided during implementation and what requires escalation.
 
 ### Checkpoint <ID> — <outcome>
 
@@ -66,10 +66,20 @@ Cover relevant boundaries, concurrency, failures, compatibility and regressions.
 - Web changes if applicable: semantic HTML, indexing intent, SEO/accessibility criteria and justified exclusions:
 - Completion handoff: exact candidate, diff, criterion evidence, deviations and blockers:
 
-## 8. Review and approval references
+## 8. Progress and decisions
+
+Maintain these records during authorized delivery. Preserve the approved plan version and record material changes under change control.
+
+- Progress — completed and remaining checkpoints, dated with evidence references:
+- Decision log — decision, rationale, authority and date:
+- Discoveries — unexpected behavior, evidence and impact:
+- Outcomes — achieved behavior, remaining gaps and recovery or follow-up:
+
+## 9. Review and approval references
 
 - Complete plan artifact/version and accessible location:
-- Independent plan review verdict and evidence reference:
+- Independent plan review verdict, exact artifact version, reviewer and evidence reference:
+- Requirement coverage checked by reviewer and unresolved material decisions:
 - Owner approval status and reference for this exact version:
 
 The coordinator records review and approval separately. Unreviewed plans and unresolved material decisions do not authorize implementation.
