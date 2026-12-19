@@ -1,5 +1,10 @@
 # Versions and compatibility
 
+## 0.6.1 — dispatch and review evidence candidate
+
+- Separate planning contexts from production authors, require explicit implementation worker dispatch and independent code/security verdicts, and record actual candidate-bound evidence before closing gates.
+- Preserve prior pins and approvals. No automatic migration or activation.
+
 ## 0.6.0 — coordinator-only and implementation-ready planning candidate
 
 - Clarifies native production-worker eligibility on the authorized platform and requires a separate worker for final report drafting. The coordinator validates and publishes reports, and blocks unavailable reporting rather than authoring it.
