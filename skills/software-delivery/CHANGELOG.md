@@ -2,6 +2,8 @@
 
 ## 0.6.1 — dispatch, planning and review evidence candidate
 
+- Honor authorized planning exceptions in dispatch and allow bounded correction planning without repeat owner approval.
+
 - Separate planning contexts from production authors, require explicit implementation worker dispatch and independent code/security verdicts, and record actual candidate-bound evidence before closing gates.
 - Keep approved plans closed for routine implementation-review corrections. Route findings to authors and affected re-verification; request fresh owner approval only for material changes.
 - Add requirement-level readiness challenges for races, failures and acceptance evidence; record progress and decisions in living plans and define a shallow-plan regression evaluation.
