@@ -1,9 +1,18 @@
 # Plan — <task ID, version / hash>
 
-- Outcome and authorized scope / exclusions:
+Use the [planning contract](../references/planning.md); scale detail to risk. Keep the plan self-contained and distinguish verified facts from proposals.
+
+- Repository, exact baseline SHA, branch/PR, plan version and task ID:
+- Observable outcome and authorized scope / exclusions / behavior to preserve:
 - Authorities (exact references), baseline, dependency status and assumptions:
 - Applicable technical documentation: target version evidence, material API/pattern source references, applicability/fallback and unresolved gaps (or justified N/A); link shared evidence under [documentation policy](../references/technical-documentation.md):
-- Route / material risks / decisions and blockers:
+- Verified current behavior, relevant flow, reusable patterns, source paths/symbols and gaps:
+- Route / material risks / resolved decisions with rationale and constraints / unresolved decisions and blockers:
+- Technical contracts: interfaces, inputs/outputs, schema, rules, authorization, validation, states, errors, compatibility and invariants:
+- Implementation mapping: verified paths/symbols, current responsibility, required change and reusable patterns; proposed new paths labeled:
+- Dependency-ordered checkpoints: required changes, constraints, completion criteria and permitted checks:
+- Execution boundaries: permitted routine choices, escalation triggers and prohibited changes:
+- Completion handoff: actual diff, criterion status, evidence, deviations, blockers and exact candidate:
 - Minimal eligible roles, sequence, parallel independent work, checkpoints, worktree/file/resource ownership, role independence, prerequisites, gate invalidation and stop conditions:
 - Production author and independent verifier (actual IDs when assigned), exclusive write scopes and prohibited counterpart changes; test-change disposition (not needed, pending/declined approval, or authorized and needed). Only for necessary authorized test changes, record a distinct test-author context and disjoint scope before test assignment; unavailable required-role disposition:
 - Authorized commands/environments and separate authoring/execution limits:
