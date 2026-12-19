@@ -3,6 +3,7 @@
 ## 0.6.1 — dispatch, planning and review evidence candidate
 
 - Separate planning contexts from production authors, require explicit implementation worker dispatch and independent code/security verdicts, and record actual candidate-bound evidence before closing gates.
+- Add requirement-level readiness challenges for races, failures and acceptance evidence; record progress and decisions in living plans and define a shallow-plan regression evaluation.
 - Require a complete task-specific plan artifact, source-grounded implementation map and acceptance matrix. Independently review the exact artifact and present it in full before owner approval; block summaries or inaccessible plans.
 - Preserve prior pins and approvals. No automatic migration or activation.
 
