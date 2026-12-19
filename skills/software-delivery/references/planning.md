@@ -8,6 +8,8 @@ The coordinator establishes the authorized outcome, source pin, baseline, risk a
 
 Inspect applicable repository instructions, approved requirements and decisions, architecture, existing source and tests, integration boundaries and version-matched documentation. Trace actual behavior through relevant entry points, data flow, state and failure paths. Identify reusable patterns, exact paths/symbols and gaps. Separate verified facts, assumptions, proposals and unresolved decisions. Research handoffs identify baseline, source locations, findings, applicability, conflicts and limitations; do not substitute summaries for material source inspection.
 
+The planner's assignment ends at the plan handoff or plan correction. It may inspect source and existing tests read-only, but cannot implement production or run implementation checks. The coordinator must provide the full reviewed plan or a readable full artifact before asking for owner approval. Dispatch production to a distinct eligible worker after approval.
+
 The planner synthesizes one coherent plan using [PLAN](../templates/PLAN.md). Resolve routine engineering choices within approved authority; escalate material product, architecture, security, data-integrity or scope decisions to the owner. Block dependent planning/authoring on unresolved material contradictions or missing evidence. Do not invent approvals, APIs, paths or contracts. Use the [technical documentation policy](technical-documentation.md).
 
 ## Output contract
