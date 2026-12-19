@@ -1,8 +1,9 @@
 # Versions and compatibility
 
-## 0.6.1 — dispatch and review evidence candidate
+## 0.6.1 — dispatch, planning and review evidence candidate
 
 - Separate planning contexts from production authors, require explicit implementation worker dispatch and independent code/security verdicts, and record actual candidate-bound evidence before closing gates.
+- Require a complete task-specific plan artifact, source-grounded implementation map and acceptance matrix. Independently review the exact artifact and present it in full before owner approval; block summaries or inaccessible plans.
 - Preserve prior pins and approvals. No automatic migration or activation.
 
 ## 0.6.0 — coordinator-only and implementation-ready planning candidate
