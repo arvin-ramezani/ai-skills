@@ -8,6 +8,14 @@ A dependent stage starts only after **all** applicable prerequisites are met for
 
 For applicable technical decisions, authoring, corrections and independent verdicts, satisfy the [version-aware documentation requirement](technical-documentation.md) within the existing stage. Include relevant shared evidence in handoffs; unresolved material version/API gaps block only dependent work. No new standalone documentation gate or mandatory researcher.
 
+## Worker dispatch protocol
+
+1. Before dispatch, record the role, actual worker/context identity, task and attempt ID, allowed actions/paths, prior roles and write provenance, baseline and expected output in [STATE](state.md). Role names and resumed contexts do not establish separation. If identity is hidden, retain other concrete evidence of distinct contexts; otherwise block the affected stage.
+2. Close planning only after the complete plan, distinct plan-review verdict and required owner approval are recorded against the same plan version. Tell the planner and plan reviewer to stop at their handoff. Never resume either to implement, run implementation checks or correct production.
+3. For an eligible authoring stage, dispatch a new production context distinct from the coordinator and both planning contexts. Confirm its assigned write scope before it edits. If dispatch fails or no eligible worker exists, block authoring or use a permitted genuine independent handoff. Do not fall back to the planner, reviewer or coordinator.
+4. Inspect the actual diff and author provenance before integration. If a planning context authored production, reject the assignment as noncompliant, preserve the diff, record the violation and stop dependent gates. Route recovery to an eligible production worker; do not relabel the author or claim independent review by an implicated context. Assess the affected output before accepting any recovery.
+5. After integration, dispatch an independent verifier for authorized checks and each required implementation reviewer for the exact candidate. When code and security reviews are required, assign distinct qualified code and security contexts and obtain separate verdicts under the applicable ordering. No implementation gate is satisfied by plan approval, a writer's self-check, a coordinator summary or an unverified claim. Record actual outputs before reporting or accepting the gate.
+
 ### Dispatch and gate closure
 
 - Select the minimum necessary roles for the current authorized stage. One qualified independent context may cover compatible roles with distinct verdicts where policy allows; no role-name quota or automatic specialist chain.
