@@ -1,5 +1,11 @@
 # Versions and compatibility
 
+## 0.7.0 — compact planning contract candidate
+
+- Default to four sections, retaining the technical decisions and verification detail required by complexity and risk.
+- Keep execution history in task state and review one complete replacement artifact when the plan changes. Preserve independent workers, approval gates, testing and security policies.
+- Proposed only; no automatic migration or activation.
+
 ## 0.6.1 — dispatch, planning and review evidence candidate
 
 - Honor authorized planning exceptions in dispatch and allow bounded correction planning without repeat owner approval.
