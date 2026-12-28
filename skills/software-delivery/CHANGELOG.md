@@ -1,5 +1,10 @@
 # Versions and compatibility
 
+## 0.8.2 — scannable documentation candidate
+
+- Require one independent rule per bullet, with its condition and observable outcome together; number rules when order matters and use bullets for multiple field definitions. Prefer concise prose for single concepts, and tables only when they help. Preserve exact schemas and every normative requirement.
+- Reject dense multi-rule prose in applicable existing reviews even when technically correct. Preserve all artifact boundaries, roles, approvals, security and verification gates. No additional gate, artifact or automatic migration of existing pins.
+
 ## 0.8.1 — documentation clarity candidate
 
 - Require plain, direct, concise wording for specifications, interface contracts, implementation plans and reports. Separate conditions and outcomes, retain required precision and invariants, and reject materially unclear or unnecessarily complex writing in existing reviews.
