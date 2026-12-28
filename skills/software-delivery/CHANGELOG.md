@@ -1,5 +1,10 @@
 # Versions and compatibility
 
+## 0.8.1 — documentation clarity candidate
+
+- Require plain, direct, concise wording for specifications, interface contracts, implementation plans and reports. Separate conditions and outcomes, retain required precision and invariants, and reject materially unclear or unnecessarily complex writing in existing reviews.
+- Preserve artifact boundaries and all existing roles, approvals, security and verification gates. No additional review stage or mandatory artifact; existing pins are unchanged until an authorized migration.
+
 ## 0.8.0 — scoped artifact boundaries candidate
 
 - Separate specifications, shared interface contracts and implementation plans by purpose. Choose only the artifacts needed for the authorized outcome, including specification- or contract-only creation and revision; retain all applicable approvals and gates.
