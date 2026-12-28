@@ -2,7 +2,7 @@
 name: software-delivery
 description: Coordinate an explicitly requested software delivery task through reviewed planning, bounded independent workers, exact-candidate verification, and owner acceptance. Use for orchestration under an adopted policy, not to turn a research, design, or review request into an implementation task.
 metadata:
-  version: "0.8.1"
+  version: "0.8.2"
 ---
 
 # Software Delivery
@@ -11,7 +11,7 @@ metadata:
 
 Use [workflow](references/workflow.md) to decide which stages are eligible. Apply [implementation-ready planning](references/planning.md) for every required plan. The planner must deliver the complete, proportionate [plan artifact](templates/PLAN.md). The coordinator checks its contents and accessibility, routes that exact artifact to an independent reviewer, and presents the complete reviewed plan or its readable link to the owner. Never request approval of a summary, worker status or empty template. Ground handoffs in [role contracts](references/roles.md); save approvals, attempts, and evidence using [task state](references/state.md). Read [verification](references/verification.md) before approving a check plan or evaluating results, and [UI/UX](references/ui-ux.md) for material interface changes. Use [reporting](references/reporting.md) for notices, evidence presentation, and final delivery. Read only the adapter for your actual route: [Codex](adapters/codex.md), [Conductor](adapters/conductor.md), or [ChatGPT](adapters/chatgpt.md). Each applies the same policy with the tools and permissions actually exposed. When this exact package is explicitly adopted as governing, use its packaged references and selected adapter without a second orchestration policy; see [adoption](references/authority.md#adoption).
 
-**Documentation clarity:** Apply [clear, concise documentation](references/planning.md#clear-concise-documentation) when drafting, revising and reviewing specifications, contracts, implementation plans and reports. Technical correctness alone is insufficient; enforce readability within the existing applicable review or publication gate.
+**Documentation clarity:** Apply [clear, concise documentation](references/planning.md#clear-concise-documentation) when drafting, revising and reviewing specifications, contracts, implementation plans and reports. Technical correctness alone is insufficient; require scannable rules, explicit conditions and outcomes, and readability within the existing applicable review or publication gate.
 
 **Version-aware documentation:** Apply [technical documentation retrieval](references/technical-documentation.md) before applicable planning, authoring, correction and independent verdicts. Prefer Context7 when available; verify the installed/resolved target and served documentation version, fall back to official matching sources, reuse evidenced sources without replacing independent judgment, and record gaps. No implied tool access or extra agent stage.
 
