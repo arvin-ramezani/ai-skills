@@ -1,5 +1,11 @@
 # Versions and compatibility
 
+## 0.8.0 — scoped artifact boundaries candidate
+
+- Separate specifications, shared interface contracts and implementation plans by purpose. Choose only the artifacts needed for the authorized outcome, including specification- or contract-only creation and revision; retain all applicable approvals and gates.
+- Reuse accepted canonical sources and qualified compatible planning/design and independent review contexts; avoid duplicated requirements, mandatory new roles and document-driven implementation authorization. Preserve security invariants, coordinator/author independence, verification and test-authorization policies.
+- Proposed only; historical specification snapshots and existing task pins remain unchanged. Review and explicit adoption are separate; no automatic migration or activation.
+
 ## 0.7.0 — compact planning contract candidate
 
 - Default to four sections, retaining the technical decisions and verification detail required by complexity and risk.

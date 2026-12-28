@@ -8,6 +8,8 @@ A dependent stage starts only after **all** applicable prerequisites are met for
 
 For applicable technical decisions, authoring, corrections and independent verdicts, satisfy the [version-aware documentation requirement](technical-documentation.md) within the existing stage. Include relevant shared evidence in handoffs; unresolved material version/API gaps block only dependent work. No new standalone documentation gate or mandatory researcher.
 
+When the requested outcome involves a specification, interface contract or implementation plan, apply [artifact boundaries](planning.md#artifact-boundaries) before dispatch to determine the actual deliverables, prerequisites and eligible roles, including documentation-only work.
+
 ## Worker dispatch protocol
 
 1. Before dispatch, record the role, actual worker/context identity, task and attempt ID, allowed actions/paths, prior roles and write provenance, baseline and expected output in [STATE](state.md). Role names and resumed contexts do not establish separation. If identity is hidden, retain other concrete evidence of distinct contexts; otherwise block the affected stage.
