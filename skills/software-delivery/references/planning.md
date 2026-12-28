@@ -14,6 +14,16 @@ Keep one authoritative location for each durable decision and reconcile affected
 
 One qualified planning/design worker may draft the applicable artifacts in dependency order; use additional specialists only for material complexity or required expertise. A distinct qualified reviewer assesses the complete exact artifacts against the applicable sources, scope, risks and downstream usability. Compatible reviews may share an independent context where policy permits; retain distinct applicable verdicts, required owner decisions and all role boundaries. Stop at the requested artifact or acceptance gate; do not dispatch implementation or test work solely because a document was produced.
 
+## Clear, concise documentation
+
+Write for the actual reader, using plain, direct English unless the document's required language differs. State expected behavior, decisions and conditions explicitly; use short sentences, one rule per bullet, or a small table when it makes distinct cases easier to compare. Lead with the normal case, then meaningful exceptions. Define unfamiliar terms once. Avoid dense paragraphs, chained conditionals, redundant qualifications, unexplained jargon and repetition of authoritative rules already defined elsewhere.
+
+Keep each artifact focused on its purpose. Preserve every material requirement, precise interface meaning, security invariant, error distinction and acceptance condition when simplifying. Reference authoritative details rather than repeating internal implementation logic in the contract. Do not trade correctness or necessary technical specificity for brevity.
+
+For example, instead of combining authorization precedence, successful responses, partial failures and dependency outages in one long paragraph, use a short decision table with the condition and observable HTTP result in each row. Define any necessary terms and priorities once; retain all materially different outcomes.
+
+Within the existing applicable artifact review, the independent reviewer must assess both technical accuracy and readability: can the intended reader understand each decision without reconstructing a chain of ambiguous conditions? Return CHANGES REQUIRED for materially unclear, unnecessarily complex or duplicated wording, even if technically correct; request targeted rewording and verify preserved semantics in the replacement. For reports, the coordinator applies the same readability standard during the existing publication check. No extra review role, standalone gate or mandatory artifact is introduced.
+
 The remaining sections define implementation-plan investigation, output and readiness review only when an implementation plan is required. For specification- or contract-only work, use the authorized draft/revision and exact-artifact independent review above, with applicable authority, acceptance and repository-publication requirements; do not generate or request approval of an unrelated implementation plan.
 
 ## Investigation and synthesis

@@ -8,6 +8,8 @@ For the [intermediate UI visual checkpoint](ui-ux.md#visual-first-delivery-and-t
 
 ## Report contract
 
+Apply [clear, concise documentation](planning.md#clear-concise-documentation) to the report; lead with the outcome and keep evidence accessible without burying the result in prose.
+
 Use one canonical English [Markdown report](../templates/REPORT.md) and its evidence. Optional standalone HTML presents the same evidence, not a competing source of truth; inline styling, escape evidence text, readable offline and on a phone. Keep the existing separate legacy Codex and standalone Task Reporting HTML interfaces unchanged until compatible approved migration. Do not introduce any unapproved appearance default.
 
 1. State outcome and exact candidate in one sentence, then repo/issue/PR, branch/base/HEAD, approved scope/exclusions, changes, roles and substitutions.
