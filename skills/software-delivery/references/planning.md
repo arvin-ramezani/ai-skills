@@ -1,6 +1,20 @@
 # Implementation-ready planning
 
-Apply when the [workflow](workflow.md) requires planning. Scale depth to complexity and risk.
+Apply to required implementation planning and the requested specification or contract work under the [workflow](workflow.md). Scale depth to complexity and risk.
+
+## Artifact boundaries
+
+At intake the coordinator selects only the deliverables needed for the authorized outcome, using existing accepted artifacts where sufficient. A task may define or revise a specification, define or extend an interface contract, produce a plan, or deliver an implementation. Do not require all three artifacts or infer implementation authorization from documentation work. This selects deliverables, not exceptions to applicable planning, repository, review or approval gates.
+
+- **Specification:** expected behavior, scope, requirements, constraints, invariants and observable acceptance. Preserve approved durable technical and security constraints; do not prescribe implementation-only queries, persistence schemas or algorithms as product requirements.
+- **Interface contract:** the shared observable agreement between components, including endpoints/operations, inputs and outputs, field types and meanings, authorization, error behavior, compatibility and relevant guarantees. Keep API consumer requirements here, not internal database design, query strategy or UI implementation.
+- **Implementation plan:** the material technical decisions needed to satisfy accepted requirements and contracts at the verified baseline, including relevant persistence schema, queries, migrations, algorithms, dependency order and verification. Leave incidental local choices to the author; reference existing durable design decisions instead of duplicating them.
+
+Keep one authoritative location for each durable decision and reconcile affected canonical sources when authorized. Preserve previously approved behavior and security invariants, even when moving implementation detail out of a specification or contract. Resolve routine engineering choices within authority; escalate only unresolved material decisions or conflicts. If a necessary missing artifact is outside authorized scope, obtain direction instead of silently expanding the task.
+
+One qualified planning/design worker may draft the applicable artifacts in dependency order; use additional specialists only for material complexity or required expertise. A distinct qualified reviewer assesses the complete exact artifacts against the applicable sources, scope, risks and downstream usability. Compatible reviews may share an independent context where policy permits; retain distinct applicable verdicts, required owner decisions and all role boundaries. Stop at the requested artifact or acceptance gate; do not dispatch implementation or test work solely because a document was produced.
+
+The remaining sections define implementation-plan investigation, output and readiness review only when an implementation plan is required. For specification- or contract-only work, use the authorized draft/revision and exact-artifact independent review above, with applicable authority, acceptance and repository-publication requirements; do not generate or request approval of an unrelated implementation plan.
 
 ## Investigation and synthesis
 
@@ -36,6 +50,7 @@ Return APPROVED only when a fresh worker can implement without inventing a mater
 ## Evaluation scenarios (not runtime evidence)
 
 - Ordinary localized work yields a compact, actionable plan with no invented complexity.
+- A contract-only definition or extension reuses accepted specifications, delivers the independently reviewed wire contract and stops before implementation; it does not manufacture an unrelated specification or plan. A full delivery uses accepted artifacts and plans only the needed changes under existing gates.
 - Complex security-sensitive work missing authority, ordering, recovery or compatibility is CHANGES REQUIRED; review the complete replacement with those decisions restored.
 - A missing artifact or worker blocks its dependent stage where no authorized exception applies. A planner never substitutes for the author; verification and review remain independent.
 - In-scope production corrections use existing approval; material changes go through renewed review and approval. Record evidence and outcomes separately from the approved plan.
